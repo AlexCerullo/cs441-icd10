@@ -1,0 +1,50 @@
+E78.5	Hyperlipidemia, unspecified
+I10	Essential (primary) hypertension
+Z87.891	Personal history of nicotine dependence
+K21.9	Gastro-esophageal reflux disease without esophagitis
+F32.9	Major depressive disorder, single episode, unspecified
+I25.10	Atherosclerotic heart disease of native coronary artery without angina pectoris
+N17.9	Acute kidney failure, unspecified
+F41.9	Anxiety disorder, unspecified
+Z79.01	Long term (current) use of anticoagulants
+Z79.4	Long term (current) use of insulin
+E03.9	Hypothyroidism, unspecified
+E11.9	Type 2 diabetes mellitus without complications
+G47.33	Obstructive sleep apnea (adult) (pediatric)
+D64.9	Anemia, unspecified
+E66.9	Obesity, unspecified
+I48.91	Unspecified atrial fibrillation
+F17.210	Nicotine dependence, cigarettes, uncomplicated
+Y92.9	Unspecified place or not applicable
+Z66	Do not resuscitate
+J45.909	Unspecified asthma, uncomplicated
+Z79.02	Long term (current) use of antithrombotics/antiplatelets
+J44.9	Chronic obstructive pulmonary disease, unspecified
+D62	Acute posthemorrhagic anemia
+N39.0	Urinary tract infection, site not specified
+I12.9	Hypertensive chronic kidney disease with stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease
+E11.22	Type 2 diabetes mellitus with diabetic chronic kidney disease
+E87.1	Hypo-osmolality and hyponatremia
+I25.2	Old myocardial infarction
+N18.9	Chronic kidney disease, unspecified
+E87.2	Acidosis
+Z86.73	Personal history of transient ischemic attack (TIA), and cerebral infarction without residual deficits
+Z95.5	Presence of coronary angioplasty implant and graft
+Z86.718	Personal history of other venous thrombosis and embolism
+G89.29	Other chronic pain
+I11.0	Hypertensive heart disease with heart failure
+K59.00	Constipation, unspecified
+N40.0	Benign prostatic hyperplasia without lower urinary tract symptoms
+N18.3	Chronic kidney disease, stage 3 (moderate)
+I48.0	Paroxysmal atrial fibrillation
+I13.0	Hypertensive heart and chronic kidney disease with heart failure and stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease
+G47.00	Insomnia, unspecified
+D69.6	Thrombocytopenia, unspecified
+Z95.1	Presence of aortocoronary bypass graft
+M10.9	Gout, unspecified
+Y92.239	Unspecified place in hospital as the place of occurrence of the external cause
+J96.01	Acute respiratory failure with hypoxia
+J18.9	Pneumonia, unspecified organism
+Z23	Encounter for immunization
+Y92.230	Patient room in hospital as the place of occurrence of the external cause
+I50.32	Chronic diastolic (congestive) heart failure

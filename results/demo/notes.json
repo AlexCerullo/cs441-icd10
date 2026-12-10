@@ -1,0 +1,39 @@
+[
+ {
+  "file": "note_1.txt",
+  "id": "PMC5011300",
+  "codes": [
+   "I10",
+   "K21.9",
+   "F32.9",
+   "Z79.4"
+  ],
+  "title": "Canagliflozin-Induced Diabetic Ketoacidosis",
+  "license": "cc-by",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5011300/"
+ },
+ {
+  "file": "note_2.txt",
+  "id": "PMC4407619",
+  "codes": [
+   "I10",
+   "K21.9",
+   "N40.0"
+  ],
+  "title": "Isolated T Wave Inversion in Lead aVL: An ECG Survey and a Case Report",
+  "license": "cc-by",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4407619/"
+ },
+ {
+  "file": "note_3.txt",
+  "id": "PMC10342132",
+  "codes": [
+   "E78.5",
+   "I10",
+   "Z79.02"
+  ],
+  "title": "Pathophysiological and Molecular Basis of the Side Effects of Ticagrelor: Lessons from a Case Report",
+  "license": "cc-by",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10342132/"
+ }
+]

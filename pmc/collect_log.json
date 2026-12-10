@@ -1,0 +1,493 @@
+[
+ {
+  "query": "hyperlipidemia",
+  "hits": 6455,
+  "screened": 12,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "several patients": 1,
+   "age": 1,
+   "length": 1
+  }
+ },
+ {
+  "query": "hypertension",
+  "hits": 6350,
+  "screened": 11,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "age": 1,
+   "length": 1
+  }
+ },
+ {
+  "query": "former smoker",
+  "hits": 948,
+  "screened": 10,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "no case section": 1
+  }
+ },
+ {
+  "query": "current smoker",
+  "hits": 882,
+  "screened": 14,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "age": 3,
+   "length": 2
+  }
+ },
+ {
+  "query": "reflux",
+  "hits": 1315,
+  "screened": 13,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "age": 3,
+   "length": 1
+  }
+ },
+ {
+  "query": "depression",
+  "hits": 324,
+  "screened": 15,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "no body": 1,
+   "age": 4,
+   "length": 1
+  }
+ },
+ {
+  "query": "anxiety",
+  "hits": 882,
+  "screened": 17,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "length": 2,
+   "no case section": 1,
+   "age": 3,
+   "title": 1,
+   "no body": 1
+  }
+ },
+ {
+  "query": "coronary artery disease",
+  "hits": 450,
+  "screened": 14,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "age": 1,
+   "length": 2,
+   "no case section": 2
+  }
+ },
+ {
+  "query": "old MI",
+  "hits": 178,
+  "screened": 13,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "age": 3,
+   "no case section": 1
+  }
+ },
+ {
+  "query": "coronary stent",
+  "hits": 29,
+  "screened": 9,
+  "kept": 9,
+  "reasons": {
+   "ok": 9
+  }
+ },
+ {
+  "query": "bypass graft",
+  "hits": 105,
+  "screened": 9,
+  "kept": 9,
+  "reasons": {
+   "ok": 9
+  }
+ },
+ {
+  "query": "acute kidney injury",
+  "hits": 4566,
+  "screened": 16,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "age": 4,
+   "no case section": 2,
+   "several patients": 1
+  }
+ },
+ {
+  "query": "anticoagulant",
+  "hits": 897,
+  "screened": 13,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "several patients": 1,
+   "age": 3
+  }
+ },
+ {
+  "query": "antiplatelet",
+  "hits": 1463,
+  "screened": 15,
+  "kept": 9,
+  "reasons": {
+   "no case section": 2,
+   "length": 3,
+   "ok": 9,
+   "age": 1
+  }
+ },
+ {
+  "query": "insulin",
+  "hits": 389,
+  "screened": 11,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "age": 2
+  }
+ },
+ {
+  "query": "hypothyroidism",
+  "hits": 388,
+  "screened": 11,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "age": 1,
+   "no case section": 1
+  }
+ },
+ {
+  "query": "type 2 diabetes",
+  "hits": 958,
+  "screened": 13,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "length": 1,
+   "age": 2,
+   "no case section": 1
+  }
+ },
+ {
+  "query": "diabetic kidney disease",
+  "hits": 509,
+  "screened": 10,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "length": 1
+  }
+ },
+ {
+  "query": "sleep apnea",
+  "hits": 1145,
+  "screened": 16,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "age": 4,
+   "no case section": 1,
+   "length": 2
+  }
+ },
+ {
+  "query": "anemia",
+  "hits": 1216,
+  "screened": 15,
+  "kept": 9,
+  "reasons": {
+   "age": 6,
+   "ok": 9
+  }
+ },
+ {
+  "query": "blood loss anemia",
+  "hits": 1921,
+  "screened": 17,
+  "kept": 9,
+  "reasons": {
+   "no body": 1,
+   "no case section": 3,
+   "age": 3,
+   "ok": 9,
+   "length": 1
+  }
+ },
+ {
+  "query": "obesity",
+  "hits": 349,
+  "screened": 10,
+  "kept": 9,
+  "reasons": {
+   "age": 1,
+   "ok": 9
+  }
+ },
+ {
+  "query": "atrial fibrillation",
+  "hits": 365,
+  "screened": 14,
+  "kept": 9,
+  "reasons": {
+   "title": 1,
+   "ok": 9,
+   "no body": 1,
+   "no case section": 2,
+   "age": 1
+  }
+ },
+ {
+  "query": "paroxysmal AF",
+  "hits": 846,
+  "screened": 10,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "no case section": 1
+  }
+ },
+ {
+  "query": "do not resuscitate",
+  "hits": 128,
+  "screened": 13,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "age": 3,
+   "length": 1
+  }
+ },
+ {
+  "query": "asthma",
+  "hits": 548,
+  "screened": 16,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "age": 5,
+   "length": 2
+  }
+ },
+ {
+  "query": "COPD",
+  "hits": 2578,
+  "screened": 12,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "length": 1,
+   "age": 1,
+   "no case section": 1
+  }
+ },
+ {
+  "query": "urinary tract infection",
+  "hits": 2901,
+  "screened": 15,
+  "kept": 9,
+  "reasons": {
+   "length": 2,
+   "age": 2,
+   "ok": 9,
+   "no case section": 2
+  }
+ },
+ {
+  "query": "chronic kidney disease",
+  "hits": 150,
+  "screened": 10,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "no case section": 1
+  }
+ },
+ {
+  "query": "CKD stage 3",
+  "hits": 176,
+  "screened": 11,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "length": 1,
+   "title": 1
+  }
+ },
+ {
+  "query": "hyponatremia",
+  "hits": 2370,
+  "screened": 10,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "length": 1
+  }
+ },
+ {
+  "query": "acidosis",
+  "hits": 3838,
+  "screened": 11,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "age": 2
+  }
+ },
+ {
+  "query": "old stroke",
+  "hits": 411,
+  "screened": 14,
+  "kept": 9,
+  "reasons": {
+   "no case section": 2,
+   "length": 2,
+   "ok": 9,
+   "title": 1
+  }
+ },
+ {
+  "query": "old VTE",
+  "hits": 174,
+  "screened": 13,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "length": 3,
+   "age": 1
+  }
+ },
+ {
+  "query": "chronic pain",
+  "hits": 1934,
+  "screened": 15,
+  "kept": 9,
+  "reasons": {
+   "age": 3,
+   "length": 2,
+   "ok": 9,
+   "no case section": 1
+  }
+ },
+ {
+  "query": "heart failure",
+  "hits": 531,
+  "screened": 11,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "length": 1,
+   "age": 1
+  }
+ },
+ {
+  "query": "constipation",
+  "hits": 5483,
+  "screened": 16,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "title": 2,
+   "age": 3,
+   "length": 2
+  }
+ },
+ {
+  "query": "prostate",
+  "hits": 848,
+  "screened": 12,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "no case section": 1,
+   "age": 1,
+   "length": 1
+  }
+ },
+ {
+  "query": "insomnia",
+  "hits": 2048,
+  "screened": 16,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "length": 4,
+   "age": 3
+  }
+ },
+ {
+  "query": "thrombocytopenia",
+  "hits": 8169,
+  "screened": 18,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "no case section": 2,
+   "length": 5,
+   "several patients": 1,
+   "age": 1
+  }
+ },
+ {
+  "query": "gout",
+  "hits": 138,
+  "screened": 12,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "length": 1,
+   "no case section": 1,
+   "age": 1
+  }
+ },
+ {
+  "query": "respiratory failure",
+  "hits": 856,
+  "screened": 9,
+  "kept": 9,
+  "reasons": {
+   "ok": 9
+  }
+ },
+ {
+  "query": "pneumonia",
+  "hits": 2279,
+  "screened": 15,
+  "kept": 9,
+  "reasons": {
+   "age": 4,
+   "ok": 9,
+   "no case section": 2
+  }
+ },
+ {
+  "query": "immunization",
+  "hits": 86,
+  "screened": 15,
+  "kept": 9,
+  "reasons": {
+   "ok": 9,
+   "age": 6
+  }
+ }
+]

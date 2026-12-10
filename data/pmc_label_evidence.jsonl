@@ -1,0 +1,494 @@
+{"id": "PMC12922549", "code": "E78.5", "evidence": "and dyslipidemia"}
+{"id": "PMC12922549", "code": "I10", "evidence": "medical history of essential hypertension"}
+{"id": "PMC12922549", "code": "Z79.01", "evidence": "His regular medication included amlodipine, losartan/hydrochlorothiazide, and apixaban"}
+{"id": "PMC12782451", "code": "I10", "evidence": "non-smoker with a history of hypertension"}
+{"id": "PMC7171735", "code": "I10", "evidence": "medical history included hypertension"}
+{"id": "PMC7171735", "code": "Z87.891", "evidence": "former smoker (20 pack-year)"}
+{"id": "PMC12328126", "code": "I10", "evidence": "hypertension"}
+{"id": "PMC12328126", "code": "K21.9", "evidence": "gastroesophageal reflux disease (GERD)"}
+{"id": "PMC12328126", "code": "E03.9", "evidence": "past medical history of hypothyroidism"}
+{"id": "PMC12328126", "code": "D64.9", "evidence": "Laboratory data showed a mild normocytic anemia"}
+{"id": "PMC8226996", "code": "F32.9", "evidence": "He had a history of depression"}
+{"id": "PMC12998531", "code": "J45.909", "evidence": "history of asthma"}
+{"id": "PMC5678795", "code": "N17.9", "evidence": "hospitalized for acute renal failure secondary to dehydration"}
+{"id": "PMC11330269", "code": "E78.5", "evidence": "dyslipidemia"}
+{"id": "PMC11330269", "code": "I10", "evidence": "hypertension"}
+{"id": "PMC11330269", "code": "Z79.02", "evidence": "He was taking aspirin, clopidogrel"}
+{"id": "PMC11330269", "code": "I25.2", "evidence": "previous myocardial infarction"}
+{"id": "PMC13414136", "code": "I10", "evidence": "20-year history of hypertension treated with perindopril"}
+{"id": "PMC13414136", "code": "I25.10", "evidence": "He had coronary artery disease with prior percutaneous coronary intervention"}
+{"id": "PMC13414136", "code": "Z79.01", "evidence": "rivaroxaban continuously for the past 5 months"}
+{"id": "PMC13414136", "code": "I48.0", "evidence": "8-year history of paroxysmal atrial fibrillation"}
+{"id": "PMC8669552", "code": "Z95.1", "evidence": "had undergone CABG due to effort angina pectoris"}
+{"id": "PMC12711498", "code": "I10", "evidence": "40-year history of hypertension"}
+{"id": "PMC12711498", "code": "I25.10", "evidence": "atherosclerotic changes in the aorta and coronary arteries"}
+{"id": "PMC12711498", "code": "D64.9", "evidence": "moderate anemia"}
+{"id": "PMC12711498", "code": "D62", "evidence": "positive fecal occult blood testing, with hemoglobin declining"}
+{"id": "PMC12711498", "code": "I48.0", "evidence": "paroxysmal atrial fibrillation"}
+{"id": "PMC4082161", "code": "Z79.01", "evidence": "started on antithrombotic therapy with warfarin"}
+{"id": "PMC4082161", "code": "Z86.73", "evidence": "he had a cerebral infarction"}
+{"id": "PMC13738450", "code": "I10", "evidence": "A 68-year-old man with hypertension"}
+{"id": "PMC13738450", "code": "E11.9", "evidence": "type 2 diabetes mellitus"}
+{"id": "PMC13738450", "code": "Z79.02", "evidence": "dual antiplatelet therapy with aspirin and a P2Y12 inhibitor"}
+{"id": "PMC13738450", "code": "Z95.5", "evidence": "previously treated by PCI of the left circumflex artery, with a patent stent"}
+{"id": "PMC13015962", "code": "Z79.4", "evidence": "outpatient insulin regimen consisted of insulin glargine 50 units once daily"}
+{"id": "PMC6854077", "code": "E03.9", "evidence": "a history of hypothyroidism on adequate treatment"}
+{"id": "PMC5011300", "code": "I10", "evidence": "type 2 diabetes mellitus, hypertension"}
+{"id": "PMC5011300", "code": "K21.9", "evidence": "gastroesophageal reflux disease"}
+{"id": "PMC5011300", "code": "F32.9", "evidence": "and depression"}
+{"id": "PMC5011300", "code": "Z79.4", "evidence": "sent home with a regimen of long- and short-acting insulins"}
+{"id": "PMC11677153", "code": "Z79.4", "evidence": "undergoing irregular treatment with insulin"}
+{"id": "PMC10311879", "code": "E78.5", "evidence": "dyslipidemia"}
+{"id": "PMC10311879", "code": "I10", "evidence": "history of hypertension"}
+{"id": "PMC10311879", "code": "K21.9", "evidence": "gastroesophageal reflux disease (GERD)"}
+{"id": "PMC10311879", "code": "G47.33", "evidence": "obstructive sleep apnea"}
+{"id": "PMC8604455", "code": "Z87.891", "evidence": "The patient was a former smoker"}
+{"id": "PMC8604455", "code": "Z79.01", "evidence": "chronic anticoagulation therapy"}
+{"id": "PMC8604455", "code": "Z79.02", "evidence": "amlodipine, aspirin, cilostazol"}
+{"id": "PMC8604455", "code": "N18.9", "evidence": "chronic renal insufficiency"}
+{"id": "PMC8604455", "code": "Z86.73", "evidence": "anemia of chronic disease, ischemic stroke"}
+{"id": "PMC5682031", "code": "E03.9", "evidence": "and hypothyroidism"}
+{"id": "PMC5682031", "code": "E66.9", "evidence": "past medical history of obesity [body mass index (BMI) 41.6]"}
+{"id": "PMC5682031", "code": "E87.2", "evidence": "lactic acidosis"}
+{"id": "PMC7676760", "code": "I48.91", "evidence": "past medical history of atrial fibrillation"}
+{"id": "PMC7676760", "code": "J45.909", "evidence": "diverticulitis, and asthma"}
+{"id": "PMC7676760", "code": "Z86.718", "evidence": "deep vein thrombosis, pulmonary embolism"}
+{"id": "PMC12834407", "code": "I48.0", "evidence": "paroxysmal atrial fibrillation (AF)"}
+{"id": "PMC10072179", "code": "D64.9", "evidence": "a blood transfusion for anemia"}
+{"id": "PMC10072179", "code": "Z66", "evidence": "eventual change to do-not-resuscitate (DNR) status"}
+{"id": "PMC12755924", "code": "E78.5", "evidence": "hyperlipidemia"}
+{"id": "PMC12755924", "code": "I10", "evidence": "hypertension"}
+{"id": "PMC12755924", "code": "K21.9", "evidence": "gastroesophageal reflux disease"}
+{"id": "PMC12755924", "code": "F41.9", "evidence": "anxiety"}
+{"id": "PMC12755924", "code": "J45.909", "evidence": "His comorbidities included asthma"}
+{"id": "PMC12755924", "code": "Z23", "evidence": "the patient's vaccines were updated as per his age"}
+{"id": "PMC10327312", "code": "I10", "evidence": "Further medical history included hypertension"}
+{"id": "PMC10327312", "code": "N17.9", "evidence": "for post-renal AKI failure and nausea"}
+{"id": "PMC10327312", "code": "Z79.01", "evidence": "oral anticoagulant therapy with Apixaban (5 mg/twice a day)"}
+{"id": "PMC10327312", "code": "I48.91", "evidence": "atrial fibrillation on oral anticoagulant therapy with Apixaban"}
+{"id": "PMC10327312", "code": "J44.9", "evidence": "chronic obstructive pulmonary disease"}
+{"id": "PMC10327312", "code": "E87.2", "evidence": "mild hyperkalemia (5.6 mmol/l) and metabolic acidosis"}
+{"id": "PMC11533468", "code": "J18.9", "evidence": "He was diagnosed with pneumonia"}
+{"id": "PMC8019162", "code": "I10", "evidence": "amlodipine 10 mg for hypertension"}
+{"id": "PMC11210433", "code": "I25.10", "evidence": "coronary artery disease with bypass surgery"}
+{"id": "PMC11210433", "code": "I12.9", "evidence": "essential hypertension, chronic kidney disease stage 3"}
+{"id": "PMC11210433", "code": "E11.22", "evidence": "type 2 diabetes mellitus"}
+{"id": "PMC11210433", "code": "N18.3", "evidence": "chronic kidney disease stage 3"}
+{"id": "PMC11210433", "code": "I48.0", "evidence": "paroxysmal atrial fibrillation"}
+{"id": "PMC11210433", "code": "Z95.1", "evidence": "She had bypass surgery around 20 years ago"}
+{"id": "PMC11210433", "code": "J18.9", "evidence": "endocarditis and multifocal pneumonia"}
+{"id": "PMC12743168", "code": "E03.9", "evidence": "woman with SCA and hypothyroidism"}
+{"id": "PMC12413986", "code": "N17.9", "evidence": "acute renal failure, for which she required four sessions of hemodialysis"}
+{"id": "PMC12413986", "code": "E87.2", "evidence": "showed hypoxemia and metabolic acidosis"}
+{"id": "PMC9117863", "code": "N17.9", "evidence": "severe acute kidney injury (AKI) with a creatinine of 6.6 mg/dL"}
+{"id": "PMC9117863", "code": "I12.9", "evidence": "hypertension, cerebrovascular accident, chronic kidney disease (CKD) stage 3a"}
+{"id": "PMC9117863", "code": "E11.22", "evidence": "type II diabetes mellitus on metformin"}
+{"id": "PMC9117863", "code": "E87.2", "evidence": "severe anion gap (AGAP) metabolic acidosis with a lactate of 20 mmol/L"}
+{"id": "PMC9117863", "code": "N18.3", "evidence": "chronic kidney disease (CKD) stage 3a"}
+{"id": "PMC12832088", "code": "E78.5", "evidence": "hyperlipidemia"}
+{"id": "PMC12832088", "code": "I10", "evidence": "hyperlipidemia, hypertension"}
+{"id": "PMC12832088", "code": "K21.9", "evidence": "gastroesophageal reflux disease"}
+{"id": "PMC12832088", "code": "I25.10", "evidence": "coronary artery disease status post-coronary artery bypass graft x3"}
+{"id": "PMC12832088", "code": "J44.9", "evidence": "chronic obstructive pulmonary disease"}
+{"id": "PMC12832088", "code": "Z95.1", "evidence": "status post-coronary artery bypass graft x3"}
+{"id": "PMC12494491", "code": "E78.5", "evidence": "hyperlipidemia"}
+{"id": "PMC12494491", "code": "F32.9", "evidence": "hyperlipidemia, depression"}
+{"id": "PMC12494491", "code": "E87.2", "evidence": "anion gap metabolic acidosis (pH 7.32, pCO2 36, HCO3 18"}
+{"id": "PMC12494491", "code": "K59.00", "evidence": "The patient had chronic dyspepsia and constipation"}
+{"id": "PMC7042142", "code": "I25.10", "evidence": "coronary artery disease (CAD) status post (s/p) three stents"}
+{"id": "PMC7042142", "code": "N17.9", "evidence": "acute kidney injury with creatinine of 5.1 mg/dL"}
+{"id": "PMC7042142", "code": "E11.9", "evidence": "diabetes mellitus"}
+{"id": "PMC7042142", "code": "I48.91", "evidence": "atrial fibrillation"}
+{"id": "PMC7042142", "code": "Z95.5", "evidence": "s/p three stents in early 2015"}
+{"id": "PMC7042142", "code": "G89.29", "evidence": "chronic back pain"}
+{"id": "PMC7042142", "code": "I11.0", "evidence": "diastolic heart failure with preserved ejection fraction"}
+{"id": "PMC7042142", "code": "Z95.1", "evidence": "coronary artery bypass graft (CABG) in late 2015"}
+{"id": "PMC9768826", "code": "I10", "evidence": "15-year history of hypertension"}
+{"id": "PMC9768826", "code": "Z87.891", "evidence": "has given up smoking for 15 years"}
+{"id": "PMC13612573", "code": "G47.00", "evidence": "nocturnal sleep-onset insomnia"}
+{"id": "PMC12906340", "code": "D64.9", "evidence": "mild anaemia"}
+{"id": "PMC12906340", "code": "D69.6", "evidence": "thrombocytopenia"}
+{"id": "PMC12811976", "code": "E11.9", "evidence": "diet-controlled type 2 diabetes mellitus"}
+{"id": "PMC12811976", "code": "M10.9", "evidence": "a history of gout"}
+{"id": "PMC10123223", "code": "N17.9", "evidence": "episode of sepsis with acute kidney injury"}
+{"id": "PMC10123223", "code": "J96.01", "evidence": "fatal cardiac arrest secondary to acute hypoxic respiratory failure"}
+{"id": "PMC11849700", "code": "I10", "evidence": "past medical history significant for hypertension"}
+{"id": "PMC11849700", "code": "E11.9", "evidence": "type 2 diabetes mellitus"}
+{"id": "PMC9519188", "code": "I10", "evidence": "past medical history of hypertension"}
+{"id": "PMC9519188", "code": "I25.10", "evidence": "coronary artery disease with three coronary artery bypass grafts"}
+{"id": "PMC9519188", "code": "E66.9", "evidence": "obesity"}
+{"id": "PMC9519188", "code": "Z95.1", "evidence": "three coronary artery bypass grafts"}
+{"id": "PMC13652362", "code": "E78.5", "evidence": "hypertension and dyslipidemia"}
+{"id": "PMC13652362", "code": "I10", "evidence": "significant for hypertension and dyslipidemia"}
+{"id": "PMC13750455", "code": "E78.5", "evidence": "and hyperlipidemia"}
+{"id": "PMC13750455", "code": "I10", "evidence": "medical history of hypertension"}
+{"id": "PMC13750455", "code": "E11.9", "evidence": "type 2 diabetes mellitus"}
+{"id": "PMC6109196", "code": "Z87.891", "evidence": "He was a former smoker (1.5 pack years)"}
+{"id": "PMC12919355", "code": "I10", "evidence": "hypertension, adequately treated with amlodipine 10 mg once daily"}
+{"id": "PMC12919355", "code": "K21.9", "evidence": "medical history of gastroesophageal reflux disease"}
+{"id": "PMC12919355", "code": "I25.10", "evidence": "intermediate stenosis (50-70%) in his proximal left anterior descending coronary artery from a calcified plaque"}
+{"id": "PMC5977411", "code": "I10", "evidence": "hypertension"}
+{"id": "PMC5977411", "code": "F32.9", "evidence": "past medical history of depression"}
+{"id": "PMC5977411", "code": "F41.9", "evidence": "anxiety"}
+{"id": "PMC11349387", "code": "J45.909", "evidence": "She has a history of asthma"}
+{"id": "PMC11349387", "code": "I12.9", "evidence": "essential hypertension ... GFR was 76 (chronic kidney disease stage 2)"}
+{"id": "PMC8221133", "code": "I10", "evidence": "GERD), hypertension, and chronic smoking"}
+{"id": "PMC8221133", "code": "K21.9", "evidence": "gastroesophageal reflux disease (GERD)"}
+{"id": "PMC8221133", "code": "F17.210", "evidence": "chronic smoking"}
+{"id": "PMC11031853", "code": "N17.9", "evidence": "acute kidney injury (AKI) characterized by serum creatinine levels 4-5 times higher than baseline"}
+{"id": "PMC12286955", "code": "I10", "evidence": "patient with hypertension, diabetes, and menopause"}
+{"id": "PMC12286955", "code": "E11.9", "evidence": "patient with hypertension, diabetes, and menopause"}
+{"id": "PMC8874813", "code": "I10", "evidence": "He had a history of hypertension"}
+{"id": "PMC8874813", "code": "Z79.02", "evidence": "dual antiplatelet therapy i.e. Aspirin and Clopidogrel for 6 months"}
+{"id": "PMC8874813", "code": "Z95.5", "evidence": "The previous LMS stent was widely patent"}
+{"id": "PMC8874813", "code": "Z95.1", "evidence": "coronary artery bypass graft surgery (CABG) 15 years ago"}
+{"id": "PMC13621268", "code": "N17.9", "evidence": "non-oliguric acute kidney injury"}
+{"id": "PMC13621268", "code": "D64.9", "evidence": "normocytic anemia (Hb 9.7 g/dL)"}
+{"id": "PMC12718428", "code": "K21.9", "evidence": "gastroesophageal reflux disease"}
+{"id": "PMC12718428", "code": "Z79.01", "evidence": "managed with apixaban and metoprolol"}
+{"id": "PMC12718428", "code": "I48.91", "evidence": "atrial fibrillation, which has been managed with apixaban and metoprolol"}
+{"id": "PMC12718428", "code": "E11.22", "evidence": "diet-controlled type 2 diabetes mellitus"}
+{"id": "PMC12718428", "code": "N18.9", "evidence": "chronic kidney disease"}
+{"id": "PMC10342132", "code": "E78.5", "evidence": "dyslipidemia"}
+{"id": "PMC10342132", "code": "I10", "evidence": "hypertension"}
+{"id": "PMC10342132", "code": "Z79.02", "evidence": "continued therapy with aspirin and prasugrel"}
+{"id": "PMC9197436", "code": "E78.5", "evidence": "diabetes mellitus, hypertension, and dyslipidemia"}
+{"id": "PMC9197436", "code": "I10", "evidence": "diabetes mellitus, hypertension, and dyslipidemia"}
+{"id": "PMC9197436", "code": "N17.9", "evidence": "mild acute kidney injury (AKI)"}
+{"id": "PMC9197436", "code": "Z79.4", "evidence": "discharged with basal bolus insulin"}
+{"id": "PMC12448679", "code": "I10", "evidence": "high blood pressure"}
+{"id": "PMC12448679", "code": "E03.9", "evidence": "history of hypothyroidism"}
+{"id": "PMC11799771", "code": "E11.9", "evidence": "5-year history of type 2 diabetes mellitus"}
+{"id": "PMC8557330", "code": "E11.22", "evidence": "maintenance dialysis due to diabetic nephropathy"}
+{"id": "PMC8557330", "code": "Z95.1", "evidence": "coronary artery bypass grafting"}
+{"id": "PMC11231748", "code": "G47.33", "evidence": "obstructive sleep apnea"}
+{"id": "PMC11231748", "code": "E66.9", "evidence": "The patient had obesity for most of his life"}
+{"id": "PMC4812605", "code": "D64.9", "evidence": "normochromic and normocytic anemia with a hemoglobin level of 11.5 g/dL"}
+{"id": "PMC10404111", "code": "F17.210", "evidence": "She smokes tobacco"}
+{"id": "PMC10404111", "code": "D62", "evidence": "The patient lost approximately 1300 mL of blood"}
+{"id": "PMC9251165", "code": "E66.9", "evidence": "A 64-year-old obese woman (body mass index 38.5 kg/m2)"}
+{"id": "PMC9036080", "code": "Z79.01", "evidence": "for atrial fibrillation he was receiving apixaban 5 mg b.i.d."}
+{"id": "PMC9036080", "code": "I48.91", "evidence": "past medical history of atrial fibrillation"}
+{"id": "PMC9036080", "code": "Z79.02", "evidence": "Apixaban and clopidogrel were held 24 h before the procedure"}
+{"id": "PMC9036080", "code": "J44.9", "evidence": "moderate chronic obstructive pulmonary disease (COPD)"}
+{"id": "PMC9036080", "code": "D62", "evidence": "down-trending haemoglobin from 9.9 to 6.1 gm/dL"}
+{"id": "PMC9036080", "code": "N18.9", "evidence": "chronic kidney disease"}
+{"id": "PMC11886802", "code": "Z79.01", "evidence": "At discharge, warfarin and aspirin were prescribed"}
+{"id": "PMC11886802", "code": "I48.0", "evidence": "bisoprolol for the paroxysmal atrial fibrillation after surgery"}
+{"id": "PMC7339469", "code": "F32.9", "evidence": "previously diagnosed with depression"}
+{"id": "PMC7339469", "code": "F17.210", "evidence": "He is a known smoker"}
+{"id": "PMC7339469", "code": "Z66", "evidence": "elected a 'do not resuscitate' status"}
+{"id": "PMC12708201", "code": "K59.00", "evidence": "recent constipation"}
+{"id": "PMC13242271", "code": "E78.5", "evidence": "hyperlipidemia"}
+{"id": "PMC13242271", "code": "I10", "evidence": "hypertension"}
+{"id": "PMC13242271", "code": "J44.9", "evidence": "chronic obstructive pulmonary disease"}
+{"id": "PMC11570705", "code": "Z79.01", "evidence": "treated with oral anticoagulants for a total of three months"}
+{"id": "PMC11570705", "code": "E11.9", "evidence": "underlying diabetes mellitus"}
+{"id": "PMC11570705", "code": "N39.0", "evidence": "treated for a chest infection and urinary tract infection"}
+{"id": "PMC11570705", "code": "J96.01", "evidence": "developed hypoxic respiratory failure"}
+{"id": "PMC10480093", "code": "D64.9", "evidence": "severe normocytic anemia"}
+{"id": "PMC10480093", "code": "N39.0", "evidence": "associated with a urinary tract infection (UTI)"}
+{"id": "PMC10480093", "code": "N18.9", "evidence": "a history of chronic kidney disease"}
+{"id": "PMC8675574", "code": "I12.9", "evidence": "hypertension, type 2 diabetes mellitus, stage 3 chronic kidney disease"}
+{"id": "PMC8675574", "code": "E11.22", "evidence": "type 2 diabetes mellitus, stage 3 chronic kidney disease"}
+{"id": "PMC8675574", "code": "N18.3", "evidence": "stage 3 chronic kidney disease"}
+{"id": "PMC12098416", "code": "Z79.4", "evidence": "Insulin therapy partially improved her symptoms"}
+{"id": "PMC12098416", "code": "E87.1", "evidence": "severe hyponatremia"}
+{"id": "PMC12906728", "code": "E87.2", "evidence": "severe metabolic acidosis"}
+{"id": "PMC13254375", "code": "F41.9", "evidence": "unspecified anxiety"}
+{"id": "PMC13254375", "code": "Z86.73", "evidence": "stroke two years prior"}
+{"id": "PMC12128685", "code": "E78.5", "evidence": "hyperlipidemia"}
+{"id": "PMC12128685", "code": "I10", "evidence": "past medical history of hypertension"}
+{"id": "PMC12128685", "code": "E66.9", "evidence": "class II obesity"}
+{"id": "PMC12128685", "code": "M10.9", "evidence": "gout"}
+{"id": "PMC10875040", "code": "I11.0", "evidence": "advanced AV block and heart failure with preserved ejection fraction (HFpEF) were diagnosed"}
+{"id": "PMC13519562", "code": "E78.5", "evidence": "dyslipidemia"}
+{"id": "PMC13519562", "code": "F32.9", "evidence": "depression"}
+{"id": "PMC13519562", "code": "I25.10", "evidence": "coronary artery disease (coronary artery bypass surgery)"}
+{"id": "PMC13519562", "code": "Z79.01", "evidence": "regular medications included apixaban 5 mg"}
+{"id": "PMC13519562", "code": "I48.91", "evidence": "atrial flutter (Figs. 1A and 1B) and atrial fibrillation"}
+{"id": "PMC13519562", "code": "N40.0", "evidence": "benign prostatic hyperplasia"}
+{"id": "PMC13519562", "code": "Z95.1", "evidence": "coronary artery bypass surgery"}
+{"id": "PMC8967077", "code": "I10", "evidence": "hypertension"}
+{"id": "PMC8967077", "code": "Z87.891", "evidence": "The patient was a former smoker for 30 years"}
+{"id": "PMC8967077", "code": "K21.9", "evidence": "gastroesophageal reflux disease"}
+{"id": "PMC8967077", "code": "I25.10", "evidence": "coronary artery disease"}
+{"id": "PMC8967077", "code": "Z79.4", "evidence": "sodium docusate, famotidine, fluticasone, insulin, valsartan"}
+{"id": "PMC8967077", "code": "Z79.02", "evidence": "Nonpsychiatric medications included aspirin, atorvastatin, clopidogrel"}
+{"id": "PMC8967077", "code": "G89.29", "evidence": "60-year-old male with chronic pain and refractory depression"}
+{"id": "PMC8967077", "code": "G47.00", "evidence": "Trazodone was raised to 300 mg for depression and insomnia"}
+{"id": "PMC13096707", "code": "D64.9", "evidence": "mild anemia (Hb 118 g/L)"}
+{"id": "PMC13096707", "code": "D69.6", "evidence": "Notable findings included thrombocytopenia (85x109/L)"}
+{"id": "PMC9148245", "code": "D64.9", "evidence": "revealed mild anemia"}
+{"id": "PMC9148245", "code": "E87.1", "evidence": "hypokalemia, hypochloremia, and hyponatremia"}
+{"id": "PMC9148245", "code": "M10.9", "evidence": "only known medical condition was gout"}
+{"id": "PMC9076057", "code": "I10", "evidence": "hypertension"}
+{"id": "PMC9076057", "code": "Z79.01", "evidence": "discharged on apixaban 5mg oral every 12 hours"}
+{"id": "PMC9076057", "code": "E11.9", "evidence": "non-insulin-dependent type 2 diabetes mellitus"}
+{"id": "PMC9076057", "code": "I48.91", "evidence": "newly-diagnosed atrial fibrillation"}
+{"id": "PMC12318512", "code": "I10", "evidence": "history of hypertension, controlled with amlodipine"}
+{"id": "PMC10938267", "code": "F17.210", "evidence": "He had been a chronic smoker for 20 years"}
+{"id": "PMC13106532", "code": "E78.5", "evidence": "She had a history of hypertension and dyslipidemia"}
+{"id": "PMC13106532", "code": "I10", "evidence": "She had a history of hypertension and dyslipidemia"}
+{"id": "PMC13696058", "code": "I10", "evidence": "history of hypertension"}
+{"id": "PMC13696058", "code": "K21.9", "evidence": "gastro-oesophageal reflux disease"}
+{"id": "PMC13696058", "code": "K59.00", "evidence": "refractory constipation"}
+{"id": "PMC11230791", "code": "Z87.891", "evidence": "The patient was a former smoker"}
+{"id": "PMC11230791", "code": "F32.9", "evidence": "past medical history of depression"}
+{"id": "PMC11230791", "code": "E66.9", "evidence": "his risk factors of obesity"}
+{"id": "PMC10092400", "code": "K21.9", "evidence": "gastroesophageal reflux disease"}
+{"id": "PMC9622708", "code": "F32.9", "evidence": "had a history of depression"}
+{"id": "PMC5797606", "code": "F32.9", "evidence": "depression/anxiety disorder"}
+{"id": "PMC5797606", "code": "F41.9", "evidence": "depression/anxiety disorder"}
+{"id": "PMC5797606", "code": "D64.9", "evidence": "reduced to 75% for the fourth and last cycle due to anemia"}
+{"id": "PMC5797606", "code": "I12.9", "evidence": "hypertension, chronic renal insufficiency"}
+{"id": "PMC5797606", "code": "E87.1", "evidence": "recurrent hyponatremia"}
+{"id": "PMC5797606", "code": "N18.9", "evidence": "chronic renal insufficiency"}
+{"id": "PMC10561524", "code": "Z87.891", "evidence": "13-pack-year smoking history quit 20 years ago"}
+{"id": "PMC7361504", "code": "E78.5", "evidence": "hyperlipidemia"}
+{"id": "PMC7361504", "code": "Z79.01", "evidence": "bridged with warfarin 5mg oral daily"}
+{"id": "PMC6827703", "code": "E78.5", "evidence": "hypertension, hyperlipidemia"}
+{"id": "PMC6827703", "code": "I10", "evidence": "significant for hypertension, hyperlipidemia, and coronary disease"}
+{"id": "PMC6827703", "code": "I25.10", "evidence": "hypertension, hyperlipidemia, and coronary disease"}
+{"id": "PMC9851417", "code": "I10", "evidence": "hypertension"}
+{"id": "PMC9851417", "code": "J44.9", "evidence": "chronic obstructive pulmonary disease"}
+{"id": "PMC9851417", "code": "Z95.1", "evidence": "coronary artery bypass surgery (over two decades prior)"}
+{"id": "PMC13627000", "code": "D69.6", "evidence": "severe thrombocytopenia"}
+{"id": "PMC13741229", "code": "I10", "evidence": "persistent AF, hypertension"}
+{"id": "PMC13741229", "code": "N17.9", "evidence": "KDIGO Stage 3 AKI"}
+{"id": "PMC13741229", "code": "Z79.01", "evidence": "commenced on apixaban 5 mg twice daily"}
+{"id": "PMC13572681", "code": "E78.5", "evidence": "atherogenic dyslipidemia with elevated LDL-C levels"}
+{"id": "PMC13572681", "code": "I25.10", "evidence": "non-obstructive atherosclerotic disease was noted in the left circumflex artery"}
+{"id": "PMC13572681", "code": "Z79.4", "evidence": "long-standing insulin-dependent diabetes mellitus (IDDM)"}
+{"id": "PMC13572681", "code": "Z79.02", "evidence": "discharged on dual antiplatelet therapy (DAPT)"}
+{"id": "PMC6393920", "code": "I10", "evidence": "treated for hypertension for more than seven years"}
+{"id": "PMC12657127", "code": "E03.9", "evidence": "A 47-year-old male with hypothyroidism"}
+{"id": "PMC9857361", "code": "E11.9", "evidence": "history of 'type 2 diabetes,' irregular oral treatment with 'metformin'"}
+{"id": "PMC7502111", "code": "I10", "evidence": "Hypertension was noted at the age of 46"}
+{"id": "PMC7502111", "code": "Z79.4", "evidence": "intensive insulin therapy was started"}
+{"id": "PMC8148337", "code": "I10", "evidence": "long-standing hypertension controlled with doxazosin, enalapril and manidipine"}
+{"id": "PMC8148337", "code": "N17.9", "evidence": "presenting oliguric acute kidney failure with an active urine sediment"}
+{"id": "PMC8148337", "code": "G47.33", "evidence": "obstructive sleep apnea syndrome managed with continuous positive airway pressure"}
+{"id": "PMC13157293", "code": "E78.5", "evidence": "hyperlipidemia"}
+{"id": "PMC13157293", "code": "F32.9", "evidence": "depression, class II obesity"}
+{"id": "PMC13157293", "code": "I25.10", "evidence": "coronary artery disease"}
+{"id": "PMC13157293", "code": "E03.9", "evidence": "hypothyroidism"}
+{"id": "PMC13157293", "code": "G47.33", "evidence": "obstructive sleep apnea"}
+{"id": "PMC13157293", "code": "E66.9", "evidence": "class II obesity (BMI 37.7 kg/m²)"}
+{"id": "PMC13157293", "code": "E11.22", "evidence": "type 2 diabetes mellitus"}
+{"id": "PMC13157293", "code": "N18.3", "evidence": "stage 3b chronic kidney disease"}
+{"id": "PMC13157293", "code": "I13.0", "evidence": "extensive past medical history of hypertension, hyperlipidemia"}
+{"id": "PMC13157293", "code": "I50.32", "evidence": "heart failure with preserved ejection fraction"}
+{"id": "PMC12187258", "code": "D64.9", "evidence": "indicating normocytic anemia"}
+{"id": "PMC8510668", "code": "E78.5", "evidence": "hyperlipidemia"}
+{"id": "PMC8510668", "code": "I10", "evidence": "hypertension"}
+{"id": "PMC8510668", "code": "Z79.01", "evidence": "deep vein thrombosis treated with rivaroxaban"}
+{"id": "PMC8510668", "code": "E11.9", "evidence": "type 2 diabetes mellitus"}
+{"id": "PMC8510668", "code": "I48.91", "evidence": "found to be in atrial fibrillation"}
+{"id": "PMC8510668", "code": "J96.01", "evidence": "acute hypoxemic respiratory failure"}
+{"id": "PMC11346586", "code": "Z79.01", "evidence": "atrial fibrillation on anticoagulation"}
+{"id": "PMC11346586", "code": "I48.91", "evidence": "history of atrial fibrillation on anticoagulation"}
+{"id": "PMC10290901", "code": "E78.5", "evidence": "hyperlipidemia"}
+{"id": "PMC10290901", "code": "E03.9", "evidence": "hypothyroidism"}
+{"id": "PMC10290901", "code": "G47.33", "evidence": "obstructive sleep apnea"}
+{"id": "PMC10290901", "code": "I48.0", "evidence": "paroxysmal atrial fibrillation"}
+{"id": "PMC8224536", "code": "I10", "evidence": "hypertension for the past five years"}
+{"id": "PMC8224536", "code": "E11.9", "evidence": "diabetes mellitus for five years ... well controlled on metformin"}
+{"id": "PMC8224536", "code": "Z66", "evidence": "she was given a DNR (do-not-resuscitate) order"}
+{"id": "PMC10680477", "code": "J45.909", "evidence": "lifelong history of asthma but has never had a relapse"}
+{"id": "PMC13111012", "code": "J44.9", "evidence": "chronic obstructive pulmonary disease"}
+{"id": "PMC13111012", "code": "E87.2", "evidence": "compensated metabolic acidosis"}
+{"id": "PMC13111012", "code": "D69.6", "evidence": "thrombocytopenia (113 G/L; standard 150–350)"}
+{"id": "PMC12202147", "code": "N39.0", "evidence": "recurrent urinary tract infection"}
+{"id": "PMC8832855", "code": "Z79.4", "evidence": "treated with glargine, aspart, and voglibose"}
+{"id": "PMC8832855", "code": "Z79.02", "evidence": "clopidogrel (75 mg per day)"}
+{"id": "PMC8832855", "code": "I12.9", "evidence": "hypertension (treated with amlodipine and ramipril)"}
+{"id": "PMC8832855", "code": "E11.22", "evidence": "a two-year history of chronic kidney disease (stage 4)"}
+{"id": "PMC8832855", "code": "Z95.5", "evidence": "two stents were placed in the left anterior descending artery"}
+{"id": "PMC6000971", "code": "N17.9", "evidence": "acute renal injury"}
+{"id": "PMC6000971", "code": "N18.3", "evidence": "a 1-year history of stage 3 chronic kidney disease"}
+{"id": "PMC12967361", "code": "E78.5", "evidence": "Lipid profile indicated mild dyslipidemia"}
+{"id": "PMC12967361", "code": "I10", "evidence": "essential hypertension"}
+{"id": "PMC12967361", "code": "E11.9", "evidence": "T2DM"}
+{"id": "PMC12967361", "code": "E87.1", "evidence": "hyponatremia (135.0 mmol/L)"}
+{"id": "PMC12967361", "code": "E87.2", "evidence": "the lactic acidosis in this case"}
+{"id": "PMC12967361", "code": "K59.00", "evidence": "cerebral ischemic focus, constipation"}
+{"id": "PMC13221205", "code": "E87.2", "evidence": "metabolic acidosis with hyperlactatemia"}
+{"id": "PMC13221205", "code": "D69.6", "evidence": "thrombocytopenia (87 × 10⁹/L)"}
+{"id": "PMC11325169", "code": "N39.0", "evidence": "admitted as a case of a complicated urinary tract infection"}
+{"id": "PMC11325169", "code": "Z86.73", "evidence": "a prior transient ischemic attack (TIA)"}
+{"id": "PMC10106009", "code": "I25.10", "evidence": "a history of coronary artery disease (CAD)"}
+{"id": "PMC10106009", "code": "F17.210", "evidence": "hypertension, tobacco dependence"}
+{"id": "PMC10106009", "code": "Z79.02", "evidence": "compliant with her dual antiplatelet therapy (DAPT)"}
+{"id": "PMC10106009", "code": "J44.9", "evidence": "chronic obstructive pulmonary disease"}
+{"id": "PMC10106009", "code": "Z95.5", "evidence": "patency of previous drug-eluting stent to the LAD"}
+{"id": "PMC10106009", "code": "I11.0", "evidence": "heart failure with preserved ejection fraction"}
+{"id": "PMC10106009", "code": "I50.32", "evidence": "heart failure with preserved ejection fraction"}
+{"id": "PMC13401791", "code": "I10", "evidence": "hypertension"}
+{"id": "PMC13401791", "code": "F17.210", "evidence": "The patient was an active smoker"}
+{"id": "PMC13401791", "code": "N40.0", "evidence": "benign prostatic hyperplasia (BPH)"}
+{"id": "PMC13674251", "code": "G47.00", "evidence": "prescribed for five days because of severe insomnia"}
+{"id": "PMC13549894", "code": "E87.2", "evidence": "Blood gas analysis indicated metabolic acidosis (pH: 7.31)"}
+{"id": "PMC8648504", "code": "I10", "evidence": "She had a history of hypertension"}
+{"id": "PMC11870751", "code": "E11.9", "evidence": "Relevant medical and surgical history includes diabetes mellitus"}
+{"id": "PMC11870751", "code": "D64.9", "evidence": "Laboratory tests revealed normocytic anemia"}
+{"id": "PMC11870751", "code": "F17.210", "evidence": "tobacco use (20 cigarettes per day since the age of 23 years)"}
+{"id": "PMC13673516", "code": "E78.5", "evidence": "dyslipidemia"}
+{"id": "PMC13673516", "code": "I10", "evidence": "hyperuricemia, and hypertension"}
+{"id": "PMC13673516", "code": "E11.9", "evidence": "type 2 diabetes mellitus treated with oral diabetes drugs"}
+{"id": "PMC10723805", "code": "Z87.891", "evidence": "she is an ex-smoker who quit 39 years ago"}
+{"id": "PMC13722839", "code": "E78.5", "evidence": "hyperlipidaemia"}
+{"id": "PMC13722839", "code": "I12.9", "evidence": "hypertension, hyperlipidaemia, and chronic kidney disease"}
+{"id": "PMC13722839", "code": "E11.22", "evidence": "diabetes mellitus, hypertension, hyperlipidaemia, and chronic kidney disease"}
+{"id": "PMC13722839", "code": "N18.9", "evidence": "chronic kidney disease"}
+{"id": "PMC13722839", "code": "M10.9", "evidence": "Her medical history included gout"}
+{"id": "PMC10735125", "code": "I10", "evidence": "has a history of high blood pressure and takes medication regularly"}
+{"id": "PMC6007533", "code": "G47.00", "evidence": "Trazodone, 50 mg at bedtime, was used for insomnia"}
+{"id": "PMC7869473", "code": "F41.9", "evidence": "He had a history of anxiety"}
+{"id": "PMC12746936", "code": "I10", "evidence": "His medical history included hypertension"}
+{"id": "PMC12746936", "code": "Z79.02", "evidence": "His regular medications included clopidogrel and a statin"}
+{"id": "PMC12746936", "code": "I25.2", "evidence": "an acute anterior wall myocardial infarction 2 years earlier"}
+{"id": "PMC12746936", "code": "Z95.5", "evidence": "implantation of a drug-eluting stent in the proximal left anterior descending artery"}
+{"id": "PMC9097639", "code": "I25.10", "evidence": "previous percutaneous coronary intervention (PCI) for severe obstruction of the circumflex coronary artery"}
+{"id": "PMC9097639", "code": "E11.9", "evidence": "history of diabetes mellitus type II"}
+{"id": "PMC9097639", "code": "I48.91", "evidence": "The electrocardiogram showed atrial fibrillation"}
+{"id": "PMC9097639", "code": "D62", "evidence": "significant hemorrhage which required surgical hemostasis"}
+{"id": "PMC9097639", "code": "Z86.73", "evidence": "history of diabetes mellitus type II, stroke"}
+{"id": "PMC9097639", "code": "Z95.5", "evidence": "circumflex artery with permeable DES"}
+{"id": "PMC11544423", "code": "I25.10", "evidence": "borderline stenosis of the left main coronary artery"}
+{"id": "PMC11544423", "code": "Z95.1", "evidence": "previously undergone coronary artery bypass grafting"}
+{"id": "PMC12318737", "code": "N17.9", "evidence": "led to acute kidney injury with a peak serum creatinine of 2.0 mg/dL"}
+{"id": "PMC13314087", "code": "E78.5", "evidence": "medical history of hyperlipidemia"}
+{"id": "PMC13314087", "code": "Z79.01", "evidence": "She was discharged on apixaban"}
+{"id": "PMC13314087", "code": "D64.9", "evidence": "mild normocytic anemia with a hemoglobin of 12 g/dL"}
+{"id": "PMC13314087", "code": "J45.909", "evidence": "asthma"}
+{"id": "PMC13526259", "code": "Z79.02", "evidence": "followed by aspirin 100 mg and clopidogrel 75 mg once daily"}
+{"id": "PMC13630756", "code": "I10", "evidence": "Hypertension for 18 years"}
+{"id": "PMC13630756", "code": "Z79.4", "evidence": "on insulin therapy"}
+{"id": "PMC13630756", "code": "E11.9", "evidence": "Type 2 diabetes mellitus for 11 years"}
+{"id": "PMC6874283", "code": "I10", "evidence": "past medical history of hypertension treated with lisinopril and propranolol"}
+{"id": "PMC11312071", "code": "I25.10", "evidence": "coronary artery disease"}
+{"id": "PMC11312071", "code": "E11.9", "evidence": "history of type 2 diabetes mellitus"}
+{"id": "PMC11312071", "code": "Z86.73", "evidence": "history of type 2 diabetes mellitus, coronary artery disease, and stroke"}
+{"id": "PMC10583988", "code": "E78.5", "evidence": "dyslipidemia"}
+{"id": "PMC10583988", "code": "E03.9", "evidence": "hypothyroidism"}
+{"id": "PMC10583988", "code": "E11.22", "evidence": "ESRD due to diabetic nephropathy"}
+{"id": "PMC10583988", "code": "Z86.73", "evidence": "history of transient ischemic attack"}
+{"id": "PMC7758532", "code": "G47.33", "evidence": "we made a diagnosis of severe OSAHS and POD"}
+{"id": "PMC10666073", "code": "E78.5", "evidence": "past medical history of hyperlipidemia"}
+{"id": "PMC12328136", "code": "I48.91", "evidence": "unmanaged atrial fibrillation due to thrombocytopenia"}
+{"id": "PMC12328136", "code": "D69.6", "evidence": "unmanaged atrial fibrillation due to thrombocytopenia"}
+{"id": "PMC7454490", "code": "E78.5", "evidence": "hyperlipidaemia"}
+{"id": "PMC7454490", "code": "N17.9", "evidence": "acute kidney injury"}
+{"id": "PMC7454490", "code": "E11.9", "evidence": "type 2 diabetes mellitus"}
+{"id": "PMC7454490", "code": "E66.9", "evidence": "obesity"}
+{"id": "PMC7454490", "code": "E87.2", "evidence": "Sodium bicarbonate was provided for severe acidosis"}
+{"id": "PMC7454490", "code": "Z86.73", "evidence": "transient ischaemic attack"}
+{"id": "PMC7454490", "code": "I11.0", "evidence": "comprising acute biventricular heart failure"}
+{"id": "PMC5124704", "code": "I10", "evidence": "history of diabetes, hypertension"}
+{"id": "PMC5124704", "code": "Z79.01", "evidence": "remained stable on Lovenox"}
+{"id": "PMC5124704", "code": "E11.9", "evidence": "history of diabetes, hypertension, and atrial fibrillation"}
+{"id": "PMC5124704", "code": "I48.91", "evidence": "atrial fibrillation"}
+{"id": "PMC5124704", "code": "E87.2", "evidence": "respiratory failure and metabolic acidosis"}
+{"id": "PMC10178823", "code": "E78.5", "evidence": "hyperlipidemia"}
+{"id": "PMC10178823", "code": "I10", "evidence": "hypertension"}
+{"id": "PMC10178823", "code": "E11.9", "evidence": "diabetes mellitus type II"}
+{"id": "PMC10178823", "code": "I48.0", "evidence": "paroxysmal atrial fibrillation"}
+{"id": "PMC10355696", "code": "E78.5", "evidence": "hyperlipidemia"}
+{"id": "PMC10355696", "code": "J45.909", "evidence": "medical history of asthma"}
+{"id": "PMC9960027", "code": "E78.5", "evidence": "hyperlipidemia (HLD)"}
+{"id": "PMC9960027", "code": "Z79.01", "evidence": "atrial fibrillation (A-fib) treated with apixaban"}
+{"id": "PMC9960027", "code": "Z79.4", "evidence": "insulin-dependent diabetes mellitus (IDDM)"}
+{"id": "PMC9960027", "code": "G47.33", "evidence": "obstructive sleep apnea (OSA)"}
+{"id": "PMC9960027", "code": "I48.91", "evidence": "atrial fibrillation (A-fib) treated with apixaban"}
+{"id": "PMC9960027", "code": "E11.22", "evidence": "insulin-dependent diabetes mellitus (IDDM), stage 4 chronic kidney disease (CKD)"}
+{"id": "PMC9960027", "code": "I13.0", "evidence": "stage 4 chronic kidney disease (CKD), heart failure with preserved ejection fraction (HFpEF)"}
+{"id": "PMC9960027", "code": "I50.32", "evidence": "heart failure with preserved ejection fraction (HFpEF)"}
+{"id": "PMC9991066", "code": "I25.10", "evidence": "coronary artery disease with three-vessel coronary artery bypass grafts"}
+{"id": "PMC9991066", "code": "Z79.01", "evidence": "apixaban 5 mg two times daily"}
+{"id": "PMC9991066", "code": "Z79.02", "evidence": "clopidogrel 75 mg daily"}
+{"id": "PMC9991066", "code": "N18.9", "evidence": "a history of chronic kidney disease"}
+{"id": "PMC9991066", "code": "Z95.5", "evidence": "The stent from the left circumflex artery to the OM was patent"}
+{"id": "PMC9991066", "code": "Z95.1", "evidence": "three-vessel coronary artery bypass grafts"}
+{"id": "PMC13219260", "code": "D64.9", "evidence": "anemia"}
+{"id": "PMC13219260", "code": "N18.3", "evidence": "Nephrology consultation considered chronic kidney disease stage 3"}
+{"id": "PMC12319625", "code": "E78.5", "evidence": "dyslipidemia"}
+{"id": "PMC12319625", "code": "I10", "evidence": "hypertension"}
+{"id": "PMC12319625", "code": "E87.2", "evidence": "metformin-associated lactic acidosis"}
+{"id": "PMC7049743", "code": "I10", "evidence": "She had hypertension for 10 years"}
+{"id": "PMC9610455", "code": "Z79.01", "evidence": "He was prescribed rivaroxaban 15 mg twice daily"}
+{"id": "PMC10717298", "code": "E78.5", "evidence": "dyslipidemia under medication"}
+{"id": "PMC10717298", "code": "I25.10", "evidence": "localized 90% stenosis in the anterior descending coronary artery"}
+{"id": "PMC10717298", "code": "Z79.4", "evidence": "type II diabetes mellitus on insulin therapy"}
+{"id": "PMC10717298", "code": "E11.9", "evidence": "type II diabetes mellitus on insulin therapy"}
+{"id": "PMC10717298", "code": "I25.2", "evidence": "inferior myocardial infarction episode approximately 20 years ago"}
+{"id": "PMC7830075", "code": "I10", "evidence": "hypertension"}
+{"id": "PMC7830075", "code": "E11.9", "evidence": "diabetes"}
+{"id": "PMC7830075", "code": "D62", "evidence": "his red blood cell count decreased and hemoglobin decreased to 51 g/L"}
+{"id": "PMC7830075", "code": "N40.0", "evidence": "benign prostatic hyperplasia"}
+{"id": "PMC13381031", "code": "D64.9", "evidence": "mild anemia (Hb 11.6 g/dL)"}
+{"id": "PMC13381031", "code": "D69.6", "evidence": "severe thrombocytopenia (platelet count 21,000/µL)"}
+{"id": "PMC11653830", "code": "M10.9", "evidence": "history of gout"}
+{"id": "PMC8918959", "code": "N17.9", "evidence": "developed an acute kidney injury with oliguria"}
+{"id": "PMC8918959", "code": "E87.2", "evidence": "lactic acidosis (2.7 mmol/L)"}
+{"id": "PMC8918959", "code": "J96.01", "evidence": "developed acute hypoxic respiratory failure"}
+{"id": "PMC12106781", "code": "I10", "evidence": "well-managed hypertension"}
+{"id": "PMC12106781", "code": "Z79.02", "evidence": "Antiplatelet and antihypertensive therapies were continued"}
+{"id": "PMC13633879", "code": "E78.5", "evidence": "hyperlipidemia"}
+{"id": "PMC13633879", "code": "I10", "evidence": "significant for hypertension"}
+{"id": "PMC13633879", "code": "I48.91", "evidence": "complicated by pulmonary edema, atrial fibrillation"}
+{"id": "PMC13633879", "code": "J18.9", "evidence": "hospital-acquired pneumonia"}
+{"id": "PMC12537366", "code": "I10", "evidence": "a medical history of hypertension for 30 years"}
+{"id": "PMC13634494", "code": "Z87.891", "evidence": "a former chronic smoker"}
+{"id": "PMC10825077", "code": "E78.5", "evidence": "dyslipidemia"}
+{"id": "PMC10825077", "code": "I10", "evidence": "chronic hypertension"}
+{"id": "PMC4407619", "code": "I10", "evidence": "included hypertension, benign prostate hyperplasia"}
+{"id": "PMC4407619", "code": "K21.9", "evidence": "gastroesophageal reflux disease (GERD)"}
+{"id": "PMC4407619", "code": "N40.0", "evidence": "benign prostate hyperplasia"}
+{"id": "PMC12452702", "code": "F32.9", "evidence": "lithium for the treatment of diagnosed depression"}
+{"id": "PMC12452702", "code": "J45.909", "evidence": "combination bronchodilator (Foster®) for allergic bronchial asthma"}
+{"id": "PMC8358798", "code": "I25.10", "evidence": "history of coronary artery disease"}
+{"id": "PMC8358798", "code": "I25.2", "evidence": "prior anterior myocardial infarction"}
+{"id": "PMC8358798", "code": "N18.9", "evidence": "chronic renal failure (estimated glomerular filtration rate of 30 ml/min/1.73 m2)"}
+{"id": "PMC11977721", "code": "I10", "evidence": "His medical history revealed hypertension"}
+{"id": "PMC11977721", "code": "Z79.02", "evidence": "already on Clopidogrel/Aspirin 75/100mg daily as part of his post-MI regimen"}
+{"id": "PMC11977721", "code": "I25.2", "evidence": "an inferior wall myocardial infarction in May 2023"}
+{"id": "PMC11977721", "code": "Z95.5", "evidence": "PCI with a DES placement at the mid-RCA"}
+{"id": "PMC8276599", "code": "E78.5", "evidence": "and dyslipidaemia"}
+{"id": "PMC8276599", "code": "I10", "evidence": "on treatment for hypertension"}
+{"id": "PMC8276599", "code": "Z87.891", "evidence": "He was a recent ex-smoker"}
+{"id": "PMC8276599", "code": "I25.10", "evidence": "showed severe proximal stenosis in the LAD artery"}
+{"id": "PMC8276599", "code": "D62", "evidence": "dropped to 79 g/L following LIMA avulsion. He received 2 units of blood transfusion"}
+{"id": "PMC8276599", "code": "Z95.1", "evidence": "He had undergone off-pump CABG surgery 4 weeks earlier"}
+{"id": "PMC9697875", "code": "Z79.01", "evidence": "transitioned to oral warfarin with a goal international normalized ratio"}
+{"id": "PMC9697875", "code": "Z95.1", "evidence": "four-vessel coronary artery bypass graft in 2017"}
+{"id": "PMC13676453", "code": "I10", "evidence": "a history of hypertension"}
+{"id": "PMC13676453", "code": "N17.9", "evidence": "postrenal acute kidney injury resulting from tumor invasion of the ureteral meatus"}
+{"id": "PMC13676453", "code": "N39.0", "evidence": "severe obstructive uropathy with associated urinary tract infection"}
+{"id": "PMC12488197", "code": "Z79.01", "evidence": "He regularly took edoxaban"}
+{"id": "PMC12488197", "code": "I48.91", "evidence": "atrial fibrillation (AF) managed with a permanent pacemaker"}
+{"id": "PMC12488197", "code": "D62", "evidence": "significant drop in haemoglobin to 76 g/L"}
+{"id": "PMC12530166", "code": "I10", "evidence": "history of hypertension, hypercholesterolemia"}
+{"id": "PMC12530166", "code": "Z79.02", "evidence": "resumed normal activities on dual antiplatelet therapy (DAPT)"}
+{"id": "PMC12530166", "code": "Z86.73", "evidence": "prior lacunar ischaemic stroke"}
+{"id": "PMC12864085", "code": "Z79.4", "evidence": "He was on insulin for glycemic control"}
+{"id": "PMC12864085", "code": "E11.22", "evidence": "10-year history of type 2 diabetes and a 3-year history of stage 4 chronic kidney disease"}
+{"id": "PMC12659714", "code": "I10", "evidence": "high blood pressure"}
+{"id": "PMC12659714", "code": "E03.9", "evidence": "Parkinson's disease, and hypothyroidism"}
+{"id": "PMC12659714", "code": "E11.9", "evidence": "type 2 diabetes mellitus"}
+{"id": "PMC12436138", "code": "Z79.4", "evidence": "the insulin dosages were adjusted accordingly"}
+{"id": "PMC6371137", "code": "I10", "evidence": "past medical history of hypertension"}
+{"id": "PMC6371137", "code": "K21.9", "evidence": "gastroesophageal reflux disease"}
+{"id": "PMC6371137", "code": "I25.10", "evidence": "coronary artery disease status post myocardial infarction"}
+{"id": "PMC6371137", "code": "G47.33", "evidence": "sleep study ... revealed mild obstructive sleep apnea"}
+{"id": "PMC6371137", "code": "J45.909", "evidence": "asthma"}
+{"id": "PMC6371137", "code": "I25.2", "evidence": "status post myocardial infarction requiring stent placement"}
+{"id": "PMC6371137", "code": "Z95.5", "evidence": "myocardial infarction requiring stent placement"}
+{"id": "PMC5019921", "code": "E03.9", "evidence": "significant for anemia, hypothyroidism"}
+{"id": "PMC5019921", "code": "D64.9", "evidence": "longstanding symptomatic normocytic anemia"}
+{"id": "PMC12276047", "code": "N17.9", "evidence": "rapidly progressive acute renal failure"}
+{"id": "PMC12276047", "code": "E03.9", "evidence": "hypothyroidism treated with levothyroxine"}
+{"id": "PMC12276047", "code": "K59.00", "evidence": "epigastric pain with one episode of vomiting, and constipation"}
+{"id": "PMC10102926", "code": "E66.9", "evidence": "44 year old obese woman"}
+{"id": "PMC11682663", "code": "I48.91", "evidence": "a medical history of atrial fibrillation for the past 3 years"}
+{"id": "PMC9682788", "code": "Z86.73", "evidence": "Her medical history included lacunar infarction"}

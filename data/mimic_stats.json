@@ -1,0 +1,32 @@
+{
+ "n_admissions": 122288,
+ "n_patients": 65665,
+ "split_sizes": {
+  "train": 97797,
+  "test": 12364,
+  "val": 12127
+ },
+ "split_patients": {
+  "test": 6566,
+  "train": 52532,
+  "val": 6567
+ },
+ "distinct_icd10_codes": 16155,
+ "top50_share_of_code_assignments": 0.35011140500605886,
+ "notes_with_zero_top50": 7185,
+ "labels_per_note": {
+  "mean": 5.0537256312966115,
+  "median": 5.0,
+  "p90": 10.0,
+  "max": 23
+ },
+ "share_notes_more_than_5_labels": 0.4055099437393694,
+ "all_codes_per_note_mean": 14.434621549129924,
+ "words_per_note": {
+  "0.1": 967.0,
+  "0.5": 1627.0,
+  "0.9": 2631.0,
+  "0.99": 3939.0
+ },
+ "words_per_note_mean": 1735.7868474421039
+}

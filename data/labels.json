@@ -1,0 +1,402 @@
+[
+ {
+  "idx": 0,
+  "code": "E78.5",
+  "mimic_code": "E785",
+  "description": "Hyperlipidemia, unspecified",
+  "n_admissions": 44038,
+  "n_train": 35253
+ },
+ {
+  "idx": 1,
+  "code": "I10",
+  "mimic_code": "I10",
+  "description": "Essential (primary) hypertension",
+  "n_admissions": 43570,
+  "n_train": 34865
+ },
+ {
+  "idx": 2,
+  "code": "Z87.891",
+  "mimic_code": "Z87891",
+  "description": "Personal history of nicotine dependence",
+  "n_admissions": 36294,
+  "n_train": 28872
+ },
+ {
+  "idx": 3,
+  "code": "K21.9",
+  "mimic_code": "K219",
+  "description": "Gastro-esophageal reflux disease without esophagitis",
+  "n_admissions": 30801,
+  "n_train": 24681
+ },
+ {
+  "idx": 4,
+  "code": "F32.9",
+  "mimic_code": "F329",
+  "description": "Major depressive disorder, single episode, unspecified",
+  "n_admissions": 23228,
+  "n_train": 18495
+ },
+ {
+  "idx": 5,
+  "code": "I25.10",
+  "mimic_code": "I2510",
+  "description": "Atherosclerotic heart disease of native coronary artery without angina pectoris",
+  "n_admissions": 22606,
+  "n_train": 18157
+ },
+ {
+  "idx": 6,
+  "code": "N17.9",
+  "mimic_code": "N179",
+  "description": "Acute kidney failure, unspecified",
+  "n_admissions": 19705,
+  "n_train": 15717
+ },
+ {
+  "idx": 7,
+  "code": "F41.9",
+  "mimic_code": "F419",
+  "description": "Anxiety disorder, unspecified",
+  "n_admissions": 19151,
+  "n_train": 15268
+ },
+ {
+  "idx": 8,
+  "code": "Z79.01",
+  "mimic_code": "Z7901",
+  "description": "Long term (current) use of anticoagulants",
+  "n_admissions": 15321,
+  "n_train": 12398
+ },
+ {
+  "idx": 9,
+  "code": "Z79.4",
+  "mimic_code": "Z794",
+  "description": "Long term (current) use of insulin",
+  "n_admissions": 15275,
+  "n_train": 12240
+ },
+ {
+  "idx": 10,
+  "code": "E03.9",
+  "mimic_code": "E039",
+  "description": "Hypothyroidism, unspecified",
+  "n_admissions": 15252,
+  "n_train": 12187
+ },
+ {
+  "idx": 11,
+  "code": "E11.9",
+  "mimic_code": "E119",
+  "description": "Type 2 diabetes mellitus without complications",
+  "n_admissions": 13572,
+  "n_train": 10803
+ },
+ {
+  "idx": 12,
+  "code": "G47.33",
+  "mimic_code": "G4733",
+  "description": "Obstructive sleep apnea (adult) (pediatric)",
+  "n_admissions": 12658,
+  "n_train": 10169
+ },
+ {
+  "idx": 13,
+  "code": "D64.9",
+  "mimic_code": "D649",
+  "description": "Anemia, unspecified",
+  "n_admissions": 12467,
+  "n_train": 9900
+ },
+ {
+  "idx": 14,
+  "code": "E66.9",
+  "mimic_code": "E669",
+  "description": "Obesity, unspecified",
+  "n_admissions": 12145,
+  "n_train": 9798
+ },
+ {
+  "idx": 15,
+  "code": "I48.91",
+  "mimic_code": "I4891",
+  "description": "Unspecified atrial fibrillation",
+  "n_admissions": 12034,
+  "n_train": 9618
+ },
+ {
+  "idx": 16,
+  "code": "F17.210",
+  "mimic_code": "F17210",
+  "description": "Nicotine dependence, cigarettes, uncomplicated",
+  "n_admissions": 11619,
+  "n_train": 9387
+ },
+ {
+  "idx": 17,
+  "code": "Y92.9",
+  "mimic_code": "Y929",
+  "description": "Unspecified place or not applicable",
+  "n_admissions": 11548,
+  "n_train": 9256
+ },
+ {
+  "idx": 18,
+  "code": "Z66",
+  "mimic_code": "Z66",
+  "description": "Do not resuscitate",
+  "n_admissions": 10743,
+  "n_train": 8597
+ },
+ {
+  "idx": 19,
+  "code": "J45.909",
+  "mimic_code": "J45909",
+  "description": "Unspecified asthma, uncomplicated",
+  "n_admissions": 10612,
+  "n_train": 8542
+ },
+ {
+  "idx": 20,
+  "code": "Z79.02",
+  "mimic_code": "Z7902",
+  "description": "Long term (current) use of antithrombotics/antiplatelets",
+  "n_admissions": 10516,
+  "n_train": 8362
+ },
+ {
+  "idx": 21,
+  "code": "J44.9",
+  "mimic_code": "J449",
+  "description": "Chronic obstructive pulmonary disease, unspecified",
+  "n_admissions": 10268,
+  "n_train": 8300
+ },
+ {
+  "idx": 22,
+  "code": "D62",
+  "mimic_code": "D62",
+  "description": "Acute posthemorrhagic anemia",
+  "n_admissions": 10130,
+  "n_train": 8129
+ },
+ {
+  "idx": 23,
+  "code": "N39.0",
+  "mimic_code": "N390",
+  "description": "Urinary tract infection, site not specified",
+  "n_admissions": 9659,
+  "n_train": 7730
+ },
+ {
+  "idx": 24,
+  "code": "I12.9",
+  "mimic_code": "I129",
+  "description": "Hypertensive chronic kidney disease with stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease",
+  "n_admissions": 9432,
+  "n_train": 7548
+ },
+ {
+  "idx": 25,
+  "code": "E11.22",
+  "mimic_code": "E1122",
+  "description": "Type 2 diabetes mellitus with diabetic chronic kidney disease",
+  "n_admissions": 9205,
+  "n_train": 7513
+ },
+ {
+  "idx": 26,
+  "code": "E87.1",
+  "mimic_code": "E871",
+  "description": "Hypo-osmolality and hyponatremia",
+  "n_admissions": 8643,
+  "n_train": 6936
+ },
+ {
+  "idx": 27,
+  "code": "I25.2",
+  "mimic_code": "I252",
+  "description": "Old myocardial infarction",
+  "n_admissions": 8577,
+  "n_train": 6798
+ },
+ {
+  "idx": 28,
+  "code": "N18.9",
+  "mimic_code": "N189",
+  "description": "Chronic kidney disease, unspecified",
+  "n_admissions": 8565,
+  "n_train": 6925
+ },
+ {
+  "idx": 29,
+  "code": "E87.2",
+  "mimic_code": "E872",
+  "description": "Acidosis",
+  "n_admissions": 8160,
+  "n_train": 6550
+ },
+ {
+  "idx": 30,
+  "code": "Z86.73",
+  "mimic_code": "Z8673",
+  "description": "Personal history of transient ischemic attack (TIA), and cerebral infarction without residual deficits",
+  "n_admissions": 7911,
+  "n_train": 6260
+ },
+ {
+  "idx": 31,
+  "code": "Z95.5",
+  "mimic_code": "Z955",
+  "description": "Presence of coronary angioplasty implant and graft",
+  "n_admissions": 7759,
+  "n_train": 6196
+ },
+ {
+  "idx": 32,
+  "code": "Z86.718",
+  "mimic_code": "Z86718",
+  "description": "Personal history of other venous thrombosis and embolism",
+  "n_admissions": 7598,
+  "n_train": 6182
+ },
+ {
+  "idx": 33,
+  "code": "G89.29",
+  "mimic_code": "G8929",
+  "description": "Other chronic pain",
+  "n_admissions": 7535,
+  "n_train": 6070
+ },
+ {
+  "idx": 34,
+  "code": "I11.0",
+  "mimic_code": "I110",
+  "description": "Hypertensive heart disease with heart failure",
+  "n_admissions": 7435,
+  "n_train": 5955
+ },
+ {
+  "idx": 35,
+  "code": "K59.00",
+  "mimic_code": "K5900",
+  "description": "Constipation, unspecified",
+  "n_admissions": 7097,
+  "n_train": 5727
+ },
+ {
+  "idx": 36,
+  "code": "N40.0",
+  "mimic_code": "N400",
+  "description": "Benign prostatic hyperplasia without lower urinary tract symptoms",
+  "n_admissions": 6816,
+  "n_train": 5501
+ },
+ {
+  "idx": 37,
+  "code": "N18.3",
+  "mimic_code": "N183",
+  "description": "Chronic kidney disease, stage 3 (moderate)",
+  "n_admissions": 6804,
+  "n_train": 5418
+ },
+ {
+  "idx": 38,
+  "code": "I48.0",
+  "mimic_code": "I480",
+  "description": "Paroxysmal atrial fibrillation",
+  "n_admissions": 6695,
+  "n_train": 5392
+ },
+ {
+  "idx": 39,
+  "code": "I13.0",
+  "mimic_code": "I130",
+  "description": "Hypertensive heart and chronic kidney disease with heart failure and stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease",
+  "n_admissions": 6516,
+  "n_train": 5261
+ },
+ {
+  "idx": 40,
+  "code": "G47.00",
+  "mimic_code": "G4700",
+  "description": "Insomnia, unspecified",
+  "n_admissions": 6450,
+  "n_train": 5184
+ },
+ {
+  "idx": 41,
+  "code": "D69.6",
+  "mimic_code": "D696",
+  "description": "Thrombocytopenia, unspecified",
+  "n_admissions": 6438,
+  "n_train": 5136
+ },
+ {
+  "idx": 42,
+  "code": "Z95.1",
+  "mimic_code": "Z951",
+  "description": "Presence of aortocoronary bypass graft",
+  "n_admissions": 6274,
+  "n_train": 4997
+ },
+ {
+  "idx": 43,
+  "code": "M10.9",
+  "mimic_code": "M109",
+  "description": "Gout, unspecified",
+  "n_admissions": 6219,
+  "n_train": 4998
+ },
+ {
+  "idx": 44,
+  "code": "Y92.239",
+  "mimic_code": "Y92239",
+  "description": "Unspecified place in hospital as the place of occurrence of the external cause",
+  "n_admissions": 5981,
+  "n_train": 4772
+ },
+ {
+  "idx": 45,
+  "code": "J96.01",
+  "mimic_code": "J9601",
+  "description": "Acute respiratory failure with hypoxia",
+  "n_admissions": 5896,
+  "n_train": 4771
+ },
+ {
+  "idx": 46,
+  "code": "J18.9",
+  "mimic_code": "J189",
+  "description": "Pneumonia, unspecified organism",
+  "n_admissions": 5790,
+  "n_train": 4697
+ },
+ {
+  "idx": 47,
+  "code": "Z23",
+  "mimic_code": "Z23",
+  "description": "Encounter for immunization",
+  "n_admissions": 5714,
+  "n_train": 4543
+ },
+ {
+  "idx": 48,
+  "code": "Y92.230",
+  "mimic_code": "Y92230",
+  "description": "Patient room in hospital as the place of occurrence of the external cause",
+  "n_admissions": 5653,
+  "n_train": 4558
+ },
+ {
+  "idx": 49,
+  "code": "I50.32",
+  "mimic_code": "I5032",
+  "description": "Chronic diastolic (congestive) heart failure",
+  "n_admissions": 5635,
+  "n_train": 4437
+ }
+]

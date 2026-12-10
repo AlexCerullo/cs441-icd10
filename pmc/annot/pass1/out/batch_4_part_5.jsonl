@@ -1,0 +1,10 @@
+{"id": "PMC13533600", "codes": [], "comment": ""}
+{"id": "PMC9851417", "codes": [{"code": "Z95.1", "evidence": "coronary artery bypass surgery (over two decades prior)"}, {"code": "I10", "evidence": "hypertension"}, {"code": "J44.9", "evidence": "chronic obstructive pulmonary disease"}], "comment": ""}
+{"id": "PMC6659762", "codes": [], "comment": ""}
+{"id": "PMC7502111", "codes": [{"code": "I10", "evidence": "Hypertension was noted at the age of 46"}, {"code": "Z79.4", "evidence": "intensive insulin therapy was started"}], "comment": "Diabetes with retinopathy and neuropathy: no E11.9; no CKD stated"}
+{"id": "PMC12187258", "codes": [{"code": "D64.9", "evidence": "indicating normocytic anemia"}], "comment": "Later anemia with dark stools not explicitly attributed to bleeding: no D62 (borderline)"}
+{"id": "PMC12202147", "codes": [{"code": "N39.0", "evidence": "recurrent urinary tract infection"}], "comment": "Aspiration pneumonia: no J18.9"}
+{"id": "PMC10313262", "codes": [], "comment": "Preeclampsia (not I10); low hemoglobin and hypoxemia without diagnosis words"}
+{"id": "PMC10680477", "codes": [{"code": "J45.909", "evidence": "lifelong history of asthma but has never had a relapse"}], "comment": ""}
+{"id": "PMC10102926", "codes": [{"code": "E66.9", "evidence": "44 year old obese woman"}], "comment": ""}
+{"id": "PMC9622708", "codes": [{"code": "F32.9", "evidence": "had a history of depression"}], "comment": ""}

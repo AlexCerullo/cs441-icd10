@@ -1,0 +1,22 @@
+{
+ "order": [
+  "prior",
+  "tfidf",
+  "tfidf_narr",
+  "bert",
+  "bert_narr",
+  "ens"
+ ],
+ "names": {
+  "prior": "Code frequency (no text)",
+  "tfidf": "TF-IDF + logistic regression",
+  "tfidf_narr": "TF-IDF, narrative sections",
+  "bert": "BERT chunks + label attention",
+  "bert_narr": "BERT, narrative sections",
+  "ens": "TF-IDF + BERT ensemble"
+ },
+ "bert_small": "s1_rpm_laat_c8",
+ "bert_full": "final_rpm_laat_c8",
+ "best": "bert",
+ "per_code_title": "Case-report test set: share of each code ranked in the top 5"
+}

@@ -1,0 +1,36 @@
+{"id": "PMC7171735", "code": "D64.9", "keep": false, "reason": "Anemia appeared under amphotericin B and the drug was stopped because of it: a drug-induced anemia, not 'unspecified'."}
+{"id": "PMC7171735", "code": "D69.6", "keep": false, "reason": "Same sentence: thrombocytopenia attributed to amphotericin B (drug-induced)."}
+{"id": "PMC8669552", "code": "Y92.239", "keep": false, "reason": "Place-of-occurrence codes are not assigned (see clarification 2)."}
+{"id": "PMC12711498", "code": "I25.10", "keep": true, "reason": "CT report states atherosclerotic changes of the coronary arteries; no angina."}
+{"id": "PMC12711498", "code": "D62", "keep": true, "reason": "Haemoglobin fell during a documented GI bleed and was transfused (clarification 1)."}
+{"id": "PMC8604455", "code": "Z79.02", "keep": true, "reason": "Cilostazol is a platelet-aggregation inhibitor taken as home medication (clarification 4)."}
+{"id": "PMC11170061", "code": "D69.6", "keep": false, "reason": "Thrombocytopenia is given as a feature of SLE: a secondary thrombocytopenia."}
+{"id": "PMC10072179", "code": "N17.9", "keep": false, "reason": "'Renal failure' is not called acute; unspecified renal failure is N19."}
+{"id": "PMC12755924", "code": "Z23", "keep": true, "reason": "Vaccines were given during the described work-up."}
+{"id": "PMC11533468", "code": "J18.9", "keep": true, "reason": "Pneumonia was diagnosed and treated for two weeks in this admission, no organism named."}
+{"id": "PMC8019162", "code": "I10", "keep": true, "reason": "Hypertension on amlodipine; the report states no CKD history and no heart failure."}
+{"id": "PMC8019162", "code": "N17.9", "keep": false, "reason": "Biopsy names the pathology (acute tubular injury, glomerulonephritis) (clarification 5)."}
+{"id": "PMC13612573", "code": "K59.00", "keep": false, "reason": "'Chronic constipation' is K59.09, a more specific code (clarification 6)."}
+{"id": "PMC10404111", "code": "D62", "keep": true, "reason": "1300 mL blood loss with haemoglobin 8.3 -> 6.0 and transfusion (clarification 1)."}
+{"id": "PMC9036080", "code": "D62", "keep": true, "reason": "Haemoglobin 9.9 -> 6.1 after pulmonary artery injury with bleeding, transfused (clarification 1)."}
+{"id": "PMC13242271", "code": "E11.9", "keep": false, "reason": "'Uncontrolled' diabetes with elevated glucose attributed to it is diabetes with hyperglycemia (E11.65)."}
+{"id": "PMC8967077", "code": "K59.00", "keep": false, "reason": "Constipation attributed to opioids is drug-induced constipation (K59.03)."}
+{"id": "PMC5797606", "code": "N18.9", "keep": true, "reason": "'Chronic renal insufficiency' is CKD, unspecified; it is the CKD behind the agreed I12.9."}
+{"id": "PMC8510668", "code": "Z86.718", "keep": false, "reason": "The DVT is recent and still under treatment: a current condition, not a history."}
+{"id": "PMC8832855", "code": "Z95.5", "keep": true, "reason": "Stents were placed at the first admission and are present at the later admission the report centres on."}
+{"id": "PMC11325169", "code": "Y92.239", "keep": false, "reason": "Place-of-occurrence codes are not assigned (see clarification 2)."}
+{"id": "PMC10106009", "code": "F17.210", "keep": true, "reason": "'Tobacco dependence' in the problem list with a pack-year smoking history."}
+{"id": "PMC13549894", "code": "N18.9", "keep": false, "reason": "CKD is only established at follow-up after the encounter (clarification 3)."}
+{"id": "PMC13673516", "code": "G47.33", "keep": false, "reason": "'Sleep apnea syndrome' with no 'obstructive': unspecified sleep apnea is G47.30."}
+{"id": "PMC9097639", "code": "I25.10", "keep": true, "reason": "Previous PCI for severe obstruction of the circumflex artery is coronary artery disease; no angina."}
+{"id": "PMC11544423", "code": "I25.10", "keep": true, "reason": "Left main stenosis on angiography in a patient with a previous bypass; no angina."}
+{"id": "PMC5124704", "code": "Y92.239", "keep": false, "reason": "Place-of-occurrence codes are not assigned (see clarification 2)."}
+{"id": "PMC10717298", "code": "D64.9", "keep": false, "reason": "Anemia is reported only at the 9-month follow-up (clarification 3)."}
+{"id": "PMC12224262", "code": "D69.6", "keep": false, "reason": "Thrombocytopenia is listed as a manifestation of SLE: secondary."}
+{"id": "PMC7830075", "code": "D62", "keep": true, "reason": "Haemoglobin 56 -> 51 g/L during gastrointestinal bleeding (clarification 1)."}
+{"id": "PMC8276599", "code": "I25.10", "keep": true, "reason": "Severe proximal LAD stenosis on angiography four weeks after bypass surgery."}
+{"id": "PMC8276599", "code": "D62", "keep": true, "reason": "Haemoglobin 100 -> 79 g/L after graft avulsion with haemorrhagic effusion, transfused (clarification 1)."}
+{"id": "PMC12530166", "code": "Z87.891", "keep": false, "reason": "Moved from cigarettes to vaping: nicotine use continues, so not a history code."}
+{"id": "PMC12276047", "code": "D64.9", "keep": false, "reason": "Microcytic hypochromic anemia indexes to D50.9, not D64.9."}
+{"id": "PMC12488197", "code": "D62", "keep": true, "reason": "Audit: haemoglobin 117 -> 76 g/L with active renal bleeding on CT, three transfusions (clarification 1).", "evidence": "significant drop in haemoglobin to 76 g/L", "source": "audit"}
+{"id": "PMC9097639", "code": "D62", "keep": true, "reason": "Audit: postoperative haemorrhage needing surgical haemostasis with haemoglobin 5.9 g/dL (clarification 1).", "evidence": "significant hemorrhage which required surgical hemostasis", "source": "audit"}

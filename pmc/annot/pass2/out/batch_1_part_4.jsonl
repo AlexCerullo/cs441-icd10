@@ -1,0 +1,10 @@
+{"id": "PMC13381031", "codes": [{"code": "D64.9", "evidence": "The complete blood count (CBC) revealed mild anemia (Hb 11.6 g/dL)"}, {"code": "D69.6", "evidence": "severe thrombocytopenia (platelet count 21,000/µL)"}], "comment": "Impaired renal function not named AKI"}
+{"id": "PMC7049743", "codes": [{"code": "I10", "evidence": "She had hypertension for 10 years"}], "comment": "Past stroke has residual hemiplegia/central pain so no Z86.73; anxiety/depression only as scores/symptoms"}
+{"id": "PMC13674251", "codes": [{"code": "G47.00", "evidence": "Diazepam 5 mg nightly was prescribed for five days because of severe insomnia"}], "comment": "Severe depressive episode and PTSD are more specific than F32.9; anxiety only mild symptoms"}
+{"id": "PMC6854077", "codes": [{"code": "E03.9", "evidence": "history of hypothyroidism on adequate treatment"}], "comment": ""}
+{"id": "PMC13414136", "codes": [{"code": "I10", "evidence": "20-year history of hypertension treated with perindopril"}, {"code": "I25.10", "evidence": "coronary artery disease with prior percutaneous coronary intervention"}, {"code": "I48.0", "evidence": "8-year history of paroxysmal atrial fibrillation"}, {"code": "Z79.01", "evidence": "received amiodarone and rivaroxaban continuously for the past 5 months"}], "comment": "Stent not stated so no Z95.5"}
+{"id": "PMC10825077", "codes": [{"code": "I10", "evidence": "45-pack-year smoking, chronic hypertension, and dyslipidemia"}, {"code": "E78.5", "evidence": "chronic hypertension, and dyslipidemia"}], "comment": "Smoking status current/former not stated"}
+{"id": "PMC11769581", "codes": [], "comment": "ESRD due to T1DM and transplant: no listed codes apply"}
+{"id": "PMC10102926", "codes": [{"code": "E66.9", "evidence": "44 year old obese woman who sustained inhalation injury"}], "comment": ""}
+{"id": "PMC11677153", "codes": [{"code": "Z79.4", "evidence": "undergoing irregular treatment with insulin"}], "comment": "T1DM so no E11 codes; hemolytic anemia is specific; hypercholesterolemia not E78.5"}
+{"id": "PMC12318512", "codes": [{"code": "I10", "evidence": "history of hypertension, controlled with amlodipine"}], "comment": ""}

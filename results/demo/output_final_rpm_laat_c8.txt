@@ -1,0 +1,36 @@
+### results/demo/note_1.txt
+Top 5 suggested ICD-10 codes
+ 1. K21.9    0.95  Gastro-esophageal reflux disease without esophagitis
+      "...ith type 2 diabetes mellitus, hypertension, gastroesophageal reflux disease, and depression presented with 4 days of nausea, vomiting, and generalized weakness. He..."
+ 2. I10      0.92  Essential (primary) hypertension
+      "A 62-year-old woman with type 2 diabetes mellitus, hypertension, gastroesophageal reflux disease, and depressio..."
+ 3. F32.9    0.83  Major depressive disorder, single episode, unspecified
+      "A 62-year-old woman with type 2 diabetes mellitus, hypertension, gastroesophageal reflux disease, and depression presented with 4 days of naus..."
+ 4. N17.9    0.58  Acute kidney failure, unspecified
+      "...hloride 112 mEq/L, CO2 <5 mEq/L, blood urea nitrogen 22 mg/dL, and creatinine 1.3 mg/dL. Blood glucose was 213 mg/..."
+ 5. Z79.4    0.42  Long term (current) use of insulin
+      "...medications were atorvastatin, metformin, sucralfate, pioglitazone, canagliflozin, exenatide, omeprazole, fluoxetine, ranitidine, lisin..."
+### results/demo/note_2.txt
+Top 5 suggested ICD-10 codes
+ 1. I10      0.98  Essential (primary) hypertension
+      "...II and upright T wave in lead aVL. His past medical and surgical history included hypertension, benign prostate hyperplasia, gastroesophageal reflux disea..."
+ 2. K21.9    0.90  Gastro-esophageal reflux disease without esophagitis
+      "...benign prostate hyperplasia, gastroesophageal reflux disease (GERD), and surgery for colon cancer. He denied using alcohol or tobacco. On presen..."
+ 3. N40.0    0.86  Benign prostatic hyperplasia without lower urinary tract symptoms
+      "...history included hypertension, benign prostate hyperplasia, gastroesophageal reflux disease (GERD), and surgery for colon cancer. He denied using alcoh..."
+ 4. I25.10   0.35  Atherosclerotic heart disease of native coronary artery without angina pectoris
+      "...ography suite and underwent a coronary angiogram. Angiography revealed a 99% mid-LAD lesion and he received a stent (Figures 4(a) and 4(b..."
+ 5. E78.5    0.15  Hyperlipidemia, unspecified
+      "...ults were unremarkable except for mildly elevated triglyceride levels (202 mg/dL) and white blood cell count (15, 600 mm3). Cardiac tropon..."
+### results/demo/note_3.txt
+Top 5 suggested ICD-10 codes
+ 1. I10      0.98  Essential (primary) hypertension
+      "A 57-year-old male patient with multiple cardiovascular risk factors, including hypertension, dyslipidemia, and a family history of coronary artery di..."
+ 2. E78.5    0.88  Hyperlipidemia, unspecified
+      "A 57-year-old male patient with multiple cardiovascular risk factors, including hypertension, dyslipidemia, and a family history of coronary artery di..."
+ 3. I25.10   0.63  Atherosclerotic heart disease of native coronary artery without angina pectoris
+      "...due to massive thrombosis in the right coronary artery and stenosis in the left anterior descending artery. Percutaneous coronary intervention (PCI) was perfor..."
+ 4. Z79.02   0.50  Long term (current) use of antithrombotics/antiplatelets
+      "...(Figure 2). In the following weeks, the patient continued therapy with aspirin and prasugrel, and no other side effects or events..."
+ 5. Z87.891  0.26  Personal history of nicotine dependence
+      "A 57-year-old male patient with multiple cardiovascular risk factors, including hypertension, dyslipidemia, and a family history of coronary artery di..."

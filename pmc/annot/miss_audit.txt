@@ -1,0 +1,337 @@
+PMC12922549 AF [1] An 81-year-old man, previously independent, with a medical history of essential hypertension, permanent atrial fibrillation, and dyslipidemia, presented to the emergency department.
+PMC12922549 CVA [6] facial paresis, moderate dysarthria consistent with a motor speech disturbance (National Institutes of Health Stroke Scale (NIHSS) item 10 score: 1), left hemiparesis (Medical Research Council grade 3 in the left upper limb and grade 4 
+PMC12782451 SMOK [1] A 46-year-old female non-smoker with a history of hypertension presented with a three-day history of chest pain.
+PMC12782451 MI [1] A diagnosis of non-ST-elevation myocardial infarction (NSTEMI) was made with a Thrombolysis in Myocardial Infarction (TIMI) risk score of 3.
+PMC7171735 DM [1] He received a diagnosis of diabetes mellitus (DM) type 2 from endocrinologist.
+PMC7171735 PNA [3] Empirical therapy was provided for community-acquired pneumonia (CAP) with piperacillin-sulbactam, moxifloxacin and ceftriaxone.
+PMC8386090 SMOK [1] erosexual sexual partners, cocaine use, heavy alcohol consumption (22 standard drinks/day) and a 10 pack-year smoking history.
+PMC8226996 AF [1] The patient had an episode of atrial fibrillation converted to sinus rhythm with flecainide two years before, had been subjected to a radiofrequency catheter ablation wi
+PMC8226996 ANX [1] A 47-year-old patient was admitted to the ED for fatigue, anxiety, headache.
+PMC12998531 HTN [1] e out neurocardiogenic syncope, we performed a tilt table test with isosorbide, showing sinus bradycardia and hypertension, excluding that aetiology.
+PMC12998531 ANX [1] A 22-year-old Latin male with a history of asthma, attention-deficit/hyperactivity disorder, and generalized anxiety disorder (GAD) is described.
+PMC5678795 HF [3] spitalization the patient was progressively weaned by inotropic agents and infusional diuretic therapy, and a heart failure pharmacological treatment was orally introduced (bisoprolol 2,5 mg, enalapril 2,5 mg, ivabradine 15 mg, canreonate 50 m
+PMC11330269 CABG [1] The patient underwent off-pump coronary artery bypass grafting.
+PMC13414136 PNA [5] he normal procalcitonin level and the lack of clinical response to empiric antibiotics made typical bacterial pneumonia less likely.
+PMC13414136 SMOK [1] He denied any drug or food allergies, smoking history, bird exposure, pet ownership, or relevant occupational exposures.
+PMC8669552 AP [1] Percutaneous coronary intervention was performed for Segments #9 and #10 after adding clopidogrel 75 mg/day to his medications.
+PMC8669552 STENT [2] After the stent deployment for each lesion, coronary artery perforation was detected by contrast injection; this was a complication fro
+PMC12711498 DM [1] An 82-year-old female with a 40-year history of hypertension and 6-year history of type 2 diabetes mellitus (managed with nifedipine sustained-release tablets, saxagliptin, and repaglinide) was admitted to the Respir
+PMC12711498 INSUL [1] levothyroxine sodium, ambroxol hydrochloride, somatostatin, omeprazole, sivelestat sodium, human albumin, and insulin glargine.
+PMC12711498 RF [1] Initial laboratory investigations demonstrated type I respiratory failure, moderate anemia, hyperglycemia, hypoalbuminemia, and hypocalcemia.
+PMC13738450 CAD [2] A 68-year-old man with hypertension, type 2 diabetes mellitus, and established coronary artery disease previously treated by PCI of the left circumflex artery, with a patent stent, presented with a 4-month history of Canad
+PMC13015962 DM [2] A 42-year-old man who has longstanding type 1 diabetes mellitus was admitted to the emergency department.
+PMC13015962 CVA [1] room, cranial computed tomography (CT) was free and did not show acute intracranial hemorrhage or established stroke (Figure 1 shows CT report).
+PMC5011300 DM [1] A 62-year-old woman with type 2 diabetes mellitus, hypertension, gastroesophageal reflux disease, and depression presented with 4 days of nausea, vomiting, an
+PMC5011300 ACID [3] Laboratory revealed a metabolic acidosis with a pH of 7.08 and anion gap >17.
+PMC5011300 DNR [1] Aggressive fluid resuscitation was undertaken and an insulin drip initiated.
+PMC11677153 DM [2] The fundus study revealed moderate diabetic retinopathy.
+PMC11677153 ANEM [2] The laboratory tests showed the following: severe macrocytic hyperchromic anemia, reticulocytes: 21.4%, peripheral lamina with spherocytes, polychromatophilia, normoblasts, and Coombs +++.
+PMC10311879 PNA [2] However, his symptoms were believed to be related to a possible pneumonia and was started on intravenous antibiotics.
+PMC8604455 ANEM [1] An 81-year-old female with past medical history of anemia of chronic disease, ischemic stroke, chronic anticoagulation therapy, chronic renal insufficiency, liver disease (mild,
+PMC11170061 HTN [1] She denied any history of systemic hypertension, diabetes mellitus, or autoimmune disease.
+PMC11170061 DM [1] She denied any history of systemic hypertension, diabetes mellitus, or autoimmune disease.
+PMC5682031 DM [6] At the age 31 years, our patient became pregnant and did not undergo routine gestational diabetes screening due to her underlying GSD.
+PMC5682031 SMOK [1] On social history, our patient was working at an office job; she denied any toxic habits including smoking or alcohol use.
+PMC5682031 INSUL [6] The elevated glucose was attributed to gestational diabetes for which she was started on insulin.
+PMC7676760 ANEM [4] There were no schistocytes on her peripheral blood smear (which can be seen in microangiopathic hemolytic anemia and disseminated intravascular coagulation).
+PMC7676760 STENT [1] Urology was consulted and opted to emergently place a left renal stent to alleviate the obstruction.
+PMC7676760 BLEED [1] On the second day, her hemoglobin decreased to 5.8 grams (g)/dL (ref range 12–16 g/dL) requiring a blood transfusion with two units of packed red blood cells.
+PMC12834407 ANX [2] extensive dermatomal coverage and deeper analgesia than local anesthesia alone, thereby reducing movement and anxiety without affecting arrhythmia inducibility.
+PMC10072179 DVT [1] She then developed a deep vein thrombosis in her left lower extremity, which was managed with an inferior vena cava (IVC) filter due to recent surgery and relati
+PMC10072179 RF [1] ack to the emergency department shortly thereafter with septic shock with associated bacteremia and fungemia, respiratory failure, and worsening leukocytosis for which she received vasopressors, shock steroids, and mechanical ventilation with an eve
+PMC11533468 ANEM [1] Liver and renal function was normal, and there was no anemia or thrombocytopenia.
+PMC11533468 PLT [1] Liver and renal function was normal, and there was no anemia or thrombocytopenia.
+PMC8019162 CKD [1] He had no personal or family history of chronic kidney disease (CKD).
+PMC8019162 SMOK [1] He denied tobacco use, illicit drug use, and toxic environmental exposure.
+PMC11210433 RF [1] a evacuation, she, unfortunately, remained intubated for the documented reason that she experienced worsening respiratory failure.
+PMC12743168 PNA [1] Multiplex PCR and CSF culture identified Streptococcus pneumoniae.
+PMC12743168 ANEM [1] Laboratory tests showed leukocytosis, anemia, and markedly elevated CRP and procalcitonin levels.
+PMC12413986 PNA [1]  wound pus swab showed a growth of Acinetobacter baumannii, and the blood cultures had a growth of Klebsiella pneumoniae sensitive to ceftazidime.
+PMC12413986 DNR [5] Cardiac resuscitation was started immediately.
+PMC9117863 PNA [1] cus epidermidis, which raised suspicion for contaminated specimens; repeat blood cultures, urine culture, and pneumonia workup came back negative.
+PMC9117863 PLT [1] 3a with baseline estimated glomerular filtration rate (eGFR) of 45 mL/minute/1.73 m2, and acquired thrombotic thrombocytopenic purpura on maintenance rituximab.
+PMC9117863 INSUL [1] y results include serum acetaminophen level of <0.3 mg/dL (normal range: 3-10 mg/dL), hemoglobin A1c of 4.6%, insulin level of 9.7 uIU/mL (optimal: ≤19.6 uIU/mL), serum creatine kinase of 21 unit/L (normal range: 20-200 unit/L), and etha
+PMC9117863 CVA [1] a, tachypnea, mild bilateral lower extremity edema, and weakness of the left side, residual from her previous stroke.
+PMC12832088 NA [7] After the patient’s hyponatremia was appropriately corrected with fluid restriction and urea sodium 15 g, he was discharged home and advised to foll
+PMC12832088 HF [1] ibitor, was added to the treatment regimen to assist with volume management secondary to potential underlying heart failure.
+PMC12494491 HTN [2] r-old Hispanic female with a past medical history of type 1 diabetes mellitus (T1DM), diabetic gastroparesis, hypertension, recurrent pyelonephritis, hyperlipidemia, depression, and end-stage renal disease (ESRD) secondary to poorly controlle
+PMC12494491 DM [3] The case involves a 27-year-old Hispanic female with a past medical history of type 1 diabetes mellitus (T1DM), diabetic gastroparesis, hypertension, recurrent pyelonephritis, hyperlipidemia, depression, and end-
+PMC12494491 THY [1] QTc, despite switching from ondansetron to scopolamine and ruling out other causes (electrolyte disturbances, hypothyroidism, and congenital).
+PMC12494491 SMOK [1] She denied the use of alcohol, tobacco, and illicit drugs.
+PMC12494491 MI [1] atient’s family history included a mother with hyperthyroidism, a maternal grandfather with heart disease and myocardial infarctions, and a paternal great-grandmother with diabetes.
+PMC13533600 DEP [1]  splenic flexure of the descending colon, with a 10-mm ulcerative lesion exhibiting an irregular margin and a depression just above it.
+PMC9768826 DM [1] He had no previous history of diabetes, tuberculosis, or surgical, trauma, or transfusion procedures.
+PMC13612573 ANX [2] sychiatric symptoms; and (3) agomelatine 25 mg orally at bedtime to regulate sleep-wake rhythm and ameliorate anxiety.
+PMC13612573 SMOK [1] h 16 years of formal education denied any family history of neurological or psychiatric disorders, as well as smoking and alcohol consumption.
+PMC12906340 PNA [1] Empirical antibiotic therapy with amoxicillin-clavulanic acid and azithromycin was initiated due to suspected pneumonia.
+PMC12906340 SMOK [2] e present the case of a 26-year-old man, employed as an agriculture worker, with a known history of cigarette smoking but no other significant medical history or chronic medication use.
+PMC12906340 RF [1] At this point, he had developed respiratory failure requiring invasive mechanical ventilation.
+PMC12906340 BLEED [1] Haemoglobin decreased to 7 g/dL, while platelet count dropped to 56 × 103 µL, motivating transfusion of one unit of erythrocytes and administration of tranexamic and aminocaproic acid.
+PMC10123223 BLEED [1] The patient was transfused for hemoglobin 6.0 g/dL and blood pressure became more acceptable but continued to have orthostatic hypotension.
+PMC11849700 PNA [1] The patient and her family were educated on potential complications, including aspiration pneumonia and the risk of falls due to her ataxia, and were advised to implement safety measures at home.
+PMC9519188 DM [1] rtension, coronary artery disease with three coronary artery bypass grafts, 30 pack-years of tobacco use, pre-diabetes, obesity, and no pneumococcal vaccination presented to the emergency room with acute encephalopathy, a Glasgow Coma S
+PMC9519188 PNA [3] hout contrast revealed left mastoid effusion and maxillary sinusitis, chest radiograph (CXR) was negative for pneumonia or infectious process, magnetic resonance imaging (MRI) of the brain with venous sinuses revealed no thrombus but had c
+PMC9519188 SMOK [1] l history of hypertension, coronary artery disease with three coronary artery bypass grafts, 30 pack-years of tobacco use, pre-diabetes, obesity, and no pneumococcal vaccination presented to the emergency room with acute encephalopathy, 
+PMC6109196 COPD [1] Based upon a recent publication detailing of guaifenesin use in a patient with chronic obstructive pulmonary disease (COPD), we felt it may also benefit this patient.
+PMC10047844 SMOK [1] In September 2021, due to a persistent dry cough, a 50-year-old woman with a 30 pack-year smoking history underwent chest x-ray and computed tomography (CT), which showed a lesion of 45 mm in the lower right lung l
+PMC12919355 DEP [1] tricular contractions in these 10 s at sub-maximal exercise (200 Watts) and only upsloping lateral ST segment depression; B, coronary computed tomography angiography with intermediate stenosis in the proximal left anterior descending coro
+PMC5977411 DNR [1] During the NGT insertion, the patient lost pulses; thus the NGT was aborted and cardiopulmonary resuscitation (CPR) was started with subsequent defibrillation with 200 J and another ampule of sodium bicarbonate, 2 g of magnesi
+PMC11349387 CKD [1] .3 mg/dL (normal: 29-226 mg/dL), urine protein was found to be 515 mg/dL (normal: <12 mg/dL), and GFR was 76 (chronic kidney disease stage 2).
+PMC8221133 DEP [2] EKG showing sinus bradycardia, ST elevation in lateral leads (I, aVL), ST depression in inferior leads (III, aVF)
+PMC8221133 CAD [1] He did not report any significant family history of coronary artery disease or cardiomyopathies.
+PMC11031853 MI [2] A 65-year-old male patient was referred to our hospital due to interventricular septal perforation following myocardial infarction.
+PMC11031853 HF [2] TTE performed 2 weeks after surgery indicated a shunt, but no signs of heart failure were observed.
+PMC12286955 AKI [2] The patient had history of acute kidney injury from previous PCI.
+PMC12286955 STENT [5] ractory chest pain, we proceeded with percutaneous coronary intervention (PCI) by implanting two drug-eluting stents (DES) in the left anterior descending artery, which was identified as the initial culprit lesion.
+PMC12286955 CABG [1] The patient had been discussed in a surgical conference and was scheduled for coronary artery bypass grafting.
+PMC12286955 CAD [2] A 54-year-old female patient with hypertension, diabetes, and menopause as risk factors for coronary artery disease came to the outpatient clinic.
+PMC12286955 HF [1] The patient exhibited no fever, signs of heart failure, or bronchospasm.
+PMC8874813 MI [3] internal mammary artery-left anterior descending artery in-stent chronic total occlusion with thrombolysis in myocardial infarction-3 flow to the distal vessel.
+PMC8874813 CAD [2] He had a history of hypertension, hypercholesterolaemia, and ischaemic heart disease with coronary artery bypass graft surgery (CABG) 15 years ago in Syria.
+PMC13621268 PNA [1] Klebsiella pneumoniae was isolated from urine and treated with cefuroxime.
+PMC13621268 SMOK [1] He did not smoke or use illicit drugs and consumed alcohol only occasionally.
+PMC13621268 HF [1] At the ED, he was deemed hemodynamically stable and treated empirically with furosemide for suspected heart failure.
+PMC12718428 DNR [1] The patient was started on broad-spectrum antibiotics and was resuscitated.
+PMC10342132 CAD [1] ient with multiple cardiovascular risk factors, including hypertension, dyslipidemia, and a family history of coronary artery disease (CAD), presented to the emergency department with chest pain lasting over 12 h.
+PMC9197436 DM [2] His past medical history includes diabetes mellitus, hypertension, and dyslipidemia, which were diagnosed 6 years prior.
+PMC9197436 ACID [5] assium (3.5–5.1), and 159.3 μmol/L creatinine (63.6–110.5) together with high anion gap (26 mmol/L) metabolic acidosis with a pH of 7.059 (7.350–7.450) and a bicarbonate of 6.6 mmol/L (22.0–26.0).
+PMC9197436 DEP [1] An electrocardiogram (ECG) showed ST depression at leads V4–V6 with raised troponin T of 7,121.2 pg/ml (NR: <34.2).
+PMC9197436 MI [1] A diagnosis of non-ST segment elevation myocardial infarction (NSTEMI) was made, and he was promptly started on double anti-platelet and anti-coagulation therapies.
+PMC9197436 DNR [1] Despite aggressive fluid resuscitation with repeated colloids (gelafundin) and crystalloids (normal saline) together with multiple sodium bicarbonate infus
+PMC11799771 PNA [3] After admission, the patient was diagnosed with severe community-acquired pneumonia and administered meropenem injection (1.0 g IV q.8 h) and oseltamivir capsules (75 mg q.
+PMC8557330 STENT [1] The remaining descending aorta was incised longitudinally, and the stent graft was removed.
+PMC11231748 DM [3] EMG showed slight sensory and motor neuropathy with axonal features consistent with diabetic peripheral neuropathy.
+PMC11231748 AF [1] Relevant family history includes father with T2D, atrial fibrillation, heart disease and mother with coronary artery disease requiring stents, hypercholesterolemia, and atrial fibrillation.
+PMC11231748 STENT [1] ncludes father with T2D, atrial fibrillation, heart disease and mother with coronary artery disease requiring stents, hypercholesterolemia, and atrial fibrillation.
+PMC11231748 CAD [1] Relevant family history includes father with T2D, atrial fibrillation, heart disease and mother with coronary artery disease requiring stents, hypercholesterolemia, and atrial fibrillation.
+PMC4812605 GERD [2] He also described reflux symptoms with acid brash, early satiety, and post-meal vomiting, occurring 30–60 minutes after meals.
+PMC4812605 SMOK [1] He did not smoke cigarettes nor drink alcohol.
+PMC9251165 ASTH [3] A 64-year-old obese woman (body mass index 38.5 kg/m2) with severe asthma, for which she had been receiving 8 weekly benralizumab (anti-interleukin-5Rα) injections since December 2019, presente
+PMC9251165 PNA [1] 2 (SARS-CoV-2), and a chest x-ray showed bilateral consolidation of the lungs in accordance with severe viral pneumonia.
+PMC9036080 HF [1] Heart failure was being managed with metoprolol tartrate 25 twice a day (b.i.d.) and torsemide 10 mg every other day, for atrial fibr
+PMC11886802 DM [1] A 53-year-old male, who initiated dialysis for end-stage renal dysfunction due to diabetic nephropathy or nephrosclerosis at our nephrology department 10 years prior, underwent annual follow-up echocardiograp
+PMC7339469 RF [1] The patient was planned for single-agent doxorubicin, but he developed respiratory failure type 2 and elected a “do not resuscitate” status, so he was referred for palliative care.
+PMC12708201 HTN [1] His medical history was unremarkable for hypertension, diabetes, or cardiovascular/cerebrovascular diseases.
+PMC12708201 DM [1] His medical history was unremarkable for hypertension, diabetes, or cardiovascular/cerebrovascular diseases.
+PMC12708201 PNA [1] left upper lung mass, bilateral pleural effusions (significantly increased from prior imaging), and bilateral pneumonia (Fig.
+PMC12708201 SMOK [1] He had a 40-year smoking history (20 cigarettes/day).
+PMC12708201 AC [1] ion and cardiac load reduction, diuretics (furosemide and bumetanide), aminophylline for bronchodilation, and rivaroxaban for anticoagulation.
+PMC13242271 ANEM [1] Her hematology and renal function panel did not demonstrate anemia, electrolyte disturbances, or renal impairment (Table 1).
+PMC13242271 STENT [2] artery thrombotic occlusion status post-percutaneous coronary intervention (PCI) with two Xience drug-eluting stents (DES) deployed in an overlapping fashion, 3.5 mm x 23 mm and x 8 mm (Figures 4-5).
+PMC13242271 MI [2] in-field 12-lead electrocardiogram (EKG) (Figure 1) raised concern for an acute inferior ST-segment elevation myocardial infarction (STEMI), and the cardiac catheterization lab was activated.
+PMC11570705 PNA [4] pneumoniae, which was susceptible to ampicillin, ampicillin-sulbactam, amoxicillin-clavulanic acid, gentamicin, carbapenems, ceft
+PMC10480093 GERD [1] A cystogram was performed and demonstrated reflux of contrast from the bladder into the stented left upper urinary tract with opacification of the colon (Figure 2).
+PMC10480093 STENT [2] level without an apparent fistula or extravasation outside of the collecting system but necessitated ureteral stent placement.
+PMC10480093 BLEED [2] olonged hospital stay associated with a urinary tract infection (UTI) and severe normocytic anemia with a low hemoglobin of 5.0 g/dL, which required multiple transfusions.
+PMC12098416 DM [2] T1DM, Type 1 diabetes mellitus; AC, Adrenal crisis; DKA, Diabetic ketoacidosis; ACTH, Adrenocorticotropic hormone; AITD, Autoimmune thyroid
+PMC12098416 THY [1] Diffuse thyroid lesions on ultrasound confirmed AITD with primary hypothyroidism, and levothyroxine replacement was initiated.
+PMC12098416 CKD [1] No significant family history, postpartum hemorrhage, tuberculosis, or chronic kidney disease was reported.
+PMC12098416 ACID [2] T1DM, Type 1 diabetes mellitus; AC, Adrenal crisis; DKA, Diabetic ketoacidosis; ACTH, Adrenocorticotropic hormone; AITD, Autoimmune thyroid disease; TCM, Traditional Chinese medicine; APS-2, Autoimm
+PMC12098416 HF [1] al diagnoses included AC, APS-2, PAI, AITD (on thyroid replacement), T1DM, diabetic ketoacidosis (DKA), acute heart failure, severe hyponatremia, and hypochloremia.
+PMC12098416 DNR [1] Immediate management included intravenous hydrocortisone (100 mg Q8h), saline resuscitation, 10% sodium chloride infusion, insulin therapy, and cardiac support.
+PMC12906728 SMOK [1] He smoked 10 pack years.
+PMC11375955 SMOK [1] She also denied a history of deep vein thrombosis, oral contraceptive use, hormone therapy use, tobacco use, alcohol use, drug use, malignancy, and prior neck disease.
+PMC11375955 DVT [1] She also denied a history of deep vein thrombosis, oral contraceptive use, hormone therapy use, tobacco use, alcohol use, drug use, malignancy, and prior neck disease.
+PMC12128685 PAIN [1] Eventually, the patient underwent an SCS trial for treatment of his chronic pain, opting for permanent implantation.
+PMC13124482 HTN [1] The patient had been in good health previously, denied any history of chronic underlying diseases such as hypertension or diabetes, no history of infectious diseases like hepatitis B, tuberculosis, or syphilis, and no family history of ma
+PMC13124482 DM [1] had been in good health previously, denied any history of chronic underlying diseases such as hypertension or diabetes, no history of infectious diseases like hepatitis B, tuberculosis, or syphilis, and no family history of malignant tu
+PMC13124482 DEP [1] (B) A smooth surface with localized depression and ulceration, showing irregularities in the mucosal layer.
+PMC8967077 DM [1] Past medical history was notable for type II diabetes mellitus, diabetic neuropathy, coronary artery disease, hypertension, gastroesophageal reflux disease, fibromyalgia, 
+PMC8967077 DEP [16] A 60-year-old male with chronic pain and refractory depression presented to our outpatient pain service with worsening depressed mood and anxiety.
+PMC8967077 ANX [1] nic pain and refractory depression presented to our outpatient pain service with worsening depressed mood and anxiety.
+PMC9148245 HTN [1] He denied any known history of hypertension, diabetes mellitus, obesity, or kidney stones and endorsed the use of Toradol and other NSAIDs at least nine days per m
+PMC9148245 DM [1] He denied any known history of hypertension, diabetes mellitus, obesity, or kidney stones and endorsed the use of Toradol and other NSAIDs at least nine days per month for
+PMC9148245 OBES [1] He denied any known history of hypertension, diabetes mellitus, obesity, or kidney stones and endorsed the use of Toradol and other NSAIDs at least nine days per month for pain relief for 
+PMC9148245 AKI [1] Initial differential at this stage included acute kidney injury (AKI) from dehydration, as he admitted to poor oral intake since the pain started.
+PMC9148245 SMOK [1] The patient denied any family history of renal or metabolic disease, tobacco use, alcohol use, or illicit drug use.
+PMC9148245 STENT [1] Ureteral stenting was not indicated.
+PMC9148245 DNR [1] With fluid resuscitation and management of gout flare-up with steroids and colchicine, the patient's renal function showed minimal improvemen
+PMC9076057 ASTH [2] We present a 66-year-old female with a past medical history of asthma, non-insulin-dependent type 2 diabetes mellitus, and hypertension presented to the emergency department with worsening 
+PMC9076057 PNA [2] Chest x-ray showed bilateral mid to lower lung hazy opacities consistent with COVID-19 pneumonia (Figure 1).
+PMC9076057 INSUL [1] We present a 66-year-old female with a past medical history of asthma, non-insulin-dependent type 2 diabetes mellitus, and hypertension presented to the emergency department with worsening shortness of 
+PMC9076057 CVA [1] Her CHA2DS2-VASc (congestive heart failure, hypertension, age ≥75 (doubled), diabetes, stroke (doubled), vascular disease, age 65 to 74, and sex category) score was 4 (age, sex, hypertension, and type 2 diabetes m
+PMC9076057 HF [1] Her CHA2DS2-VASc (congestive heart failure, hypertension, age ≥75 (doubled), diabetes, stroke (doubled), vascular disease, age 65 to 74, and sex category) score w
+PMC9076057 RF [1] ctive cough with white sputum one day after a recent discharge during which she was treated for acute hypoxic respiratory failure secondary to COVID-19 infection.
+PMC10938267 HTN [1] revealed recurrent respiratory infections in childhood and early adulthood, but no bronchial asthma, systemic hypertension, diabetes mellitus, or tuberculosis.
+PMC10938267 DM [1] rent respiratory infections in childhood and early adulthood, but no bronchial asthma, systemic hypertension, diabetes mellitus, or tuberculosis.
+PMC10938267 ASTH [1]  medical history revealed recurrent respiratory infections in childhood and early adulthood, but no bronchial asthma, systemic hypertension, diabetes mellitus, or tuberculosis.
+PMC13106532 DEP [4]  developed chest discomfort accompanied by ST-segment elevation in aVR and anterior leads, with reciprocal ST depression in inferior leads (Figure 1).
+PMC13106532 CAD [2] She denied any prior history of exertional angina, syncope, or documented ischemic heart disease.
+PMC13696058 DEP [10] A 74-year-old retired engineer with a history of hypertension and recurrent depressive disorder was admitted to a general medical ward with significant weight loss, poor oral intake, and refractory consti
+PMC13696058 ANX [1]  assessment revealed profound depressive symptoms including low mood, anhedonia, hopelessness, health-related anxiety focused on bowel function, and poor engagement with treatment.
+PMC11230791 HTN [2] Vitals on admission were notable for hypertension (175/110) but were otherwise unremarkable.
+PMC11230791 GERD [1] Differential diagnoses included acute coronary syndrome, aortic dissection, gastroesophageal reflux disease, and pericarditis.
+PMC7329007 SMOK [1] He also had a 15-pack-year smoking history and a long-term history of alcohol intake with an average of 100 g/day.
+PMC7329007 DNR [1] Noradrenaline was intravenously injected and fluid resuscitation was conducted.
+PMC5797606 SMOK [1] t hyponatremia, hypercholesterinemia, peripheral arterial occlusive disease, depression/anxiety disorder, and smoking (25 pack years).
+PMC10561524 HTN [1] The patient had no prior history of coronary artery disease, radiation therapy, heart failure, hypertension, diabetes, hyperlipidemia, or thyroid disease.
+PMC10561524 LIPID [1] nt had no prior history of coronary artery disease, radiation therapy, heart failure, hypertension, diabetes, hyperlipidemia, or thyroid disease.
+PMC10561524 DM [1] The patient had no prior history of coronary artery disease, radiation therapy, heart failure, hypertension, diabetes, hyperlipidemia, or thyroid disease.
+PMC10561524 ANEM [1] Significant anemia was not present and therefore hemolytic markers were not obtained.
+PMC10561524 DEP [1] Electrocardiogram showed dynamic ST depressions in precordial leads V3-5 without evidence of reciprocal changes (Figure 1).
+PMC10561524 CAD [2] The patient had no prior history of coronary artery disease, radiation therapy, heart failure, hypertension, diabetes, hyperlipidemia, or thyroid disease.
+PMC10561524 HF [1] The patient had no prior history of coronary artery disease, radiation therapy, heart failure, hypertension, diabetes, hyperlipidemia, or thyroid disease.
+PMC7361504 PNA [1] He was treated for pneumonia six weeks before presentation with antibiotics, and since then, he has been experiencing exertional dyspnea.
+PMC7361504 MI [1] There was no evidence of fixed defects on the stress test, suggesting no evidence of prior myocardial infarction or scar tissue within the myocardium.
+PMC7361504 CVA [2] The patient denied any prior history of deep vein thrombosis, transient ischemic attack, or stroke.
+PMC7361504 DVT [1] The patient denied any prior history of deep vein thrombosis, transient ischemic attack, or stroke.
+PMC6827703 DEP [1] An electrocardiogram (EKG) showed normal sinus rhythm with down-sloping ST depressions and T-wave inversions.
+PMC9851417 SMOK [1] Otherwise, he was a non-smoker, did not drink alcohol, lived alone, and was independent with activities of daily living.
+PMC13627000 PNA [1] pneumoniae bacteremia treated with antibiotics and mild cytopenias.
+PMC13627000 HF [1] ase was characterized by advanced valvular pathology requiring multiple surgical interventions and subsequent heart failure.
+PMC13741229 BLEED [1] Haemoglobin fell from 132 to 83 g/L (normal: 120–160 g/L) in the absence of overt bleeding; lactate dehydrogenase (LDH) was elevated at 597 U/L (normal: 135–214 U/L); haptoglobin was undetectable (normal: 0.
+PMC13572681 DM [2] A 39-year-old female with a history of long-standing insulin-dependent diabetes mellitus (IDDM).
+PMC13572681 DEP [2] Electrocardiography demonstrated ST-segment elevation in leads V1–V3, I, and aVL with reciprocal ST-segment depression in the inferior leads, consistent with acute extensive anterior STEMI (Figure 2).
+PMC13572681 STENT [2] A 3.0 × 15 mm Resolute Onyx Frontier drug-eluting stent was deployed at 14 atmospheres followed by post-dilatation using a 3.5 × 10 mm non-compliant DEMAX balloon with success
+PMC13572681 MI [1] Given the clinical urgency of the acute myocardial infarction and the need to minimize door-to-wire crossing time, non-selective angiographic injections were performed near the left
+PMC13572681 HF [3] The patient received emergency anti-ischemic and heart failure management in the emergency department including morphine, aspirin, clopidogrel, intravenous unfractionated heparin, an
+PMC6393920 DM [5] He had yearly medical evaluations but was never diagnosed with diabetes (postprandial glucose and hemoglobin A1c [HbA1c] levels in March 2017: 141 mg/dL and 5.4%, respectively).
+PMC6393920 INSUL [13]  because his postprandial C-peptide level was low (1.15 ng/mL), the patient's pancreas presumably had reduced insulin-secreting capacity.
+PMC9857361 PNA [1] Klebsiella pneumoniae was cultured in both the drainage fluid and venous blood.
+PMC9857361 INSUL [2] He refused the insulin hypoglycemic program and only gave temporary insulin for blood glucose control 1 + month later, the patient visited our
+PMC7502111 DM [3] Diabetes mellitus (DM) was diagnosed at the age of 51.
+PMC7502111 SMOK [1] Smoking history and family history of diabetes were not noted.
+PMC8148337 PNA [1] sopharyngeal SARS-CoV-2 RNA-PCR was positive and the patient was diagnosed with Covid-19 associated bilateral pneumonia.
+PMC8148337 RF [1] On day +6, the patient evolved into a progressive respiratory failure, requiring mechanical ventilation in the intensive care unit (ICU).
+PMC13157293 PNA [1] An initial CT-guided left lower lobe lung biopsy showed findings suggestive of organizing pneumonia, including interstitial fibrosis, intra-alveolar fibrin with macrophages, and focal interalveolar pneumocyte proliferat
+PMC13157293 ANEM [1] Normocytic anemia was present.
+PMC13157293 PLT [1] Thrombocytopenia was noted.
+PMC12187258 SMOK [1] The patient was a lifetime nonsmoker and consumed alcohol infrequently.
+PMC12187258 BLEED [1]  brief hospitalization for anemia and dark stools after initiating outpatient chemotherapy – during which his hemoglobin level dropped to 6.4 g/dL, for which he received packed red blood cells transfusion.
+PMC8510668 OBES [1]  deep vein thrombosis treated with rivaroxaban, recent resolution of a large right-sided pneumothorax, morbid obesity for her entire recorded adult life with body mass index (BMI) of 41.6, hypertension, type 2 diabetes mellitus, hyper
+PMC11346586 CONS [1] Lastly, he denied fevers, chills, nausea, vomiting, dysuria, hematuria, diarrhea, constipation, chest pain, and shortness of breath.
+PMC11346586 SMOK [1] He admitted to smoking marijuana daily and drinking up to three beers per day.
+PMC10290901 SMOK [1] The patient had a history of smoking (15 packs per year) and current alcohol use of 10 beers daily for 30 years.
+PMC10290901 DNR [1] reatment, the patient experienced confusion, dehydration, fatigue, and falls, requiring an ER visit for fluid resuscitation.
+PMC8224536 PNA [2] After a chest X-ray was completed, she was diagnosed with a COVID-19 infection, complicated by pneumonia.
+PMC8224536 SMOK [1] She is not a smoker and has no history of alcohol or drug abuse.
+PMC10680477 ANEM [1] The extra-oral examination showed a symmetrical face, non-anemic conjunctiva, non-icteric sclera, and dry lips (Figure 1A).
+PMC10680477 DEP [1] The Depression Anxiety Stress Scale (DASS)-21 test indicated normal levels of depression (2), anxiety (3), and stress (0) in the ass
+PMC10680477 ANX [1] The Depression Anxiety Stress Scale (DASS)-21 test indicated normal levels of depression (2), anxiety (3), and stress (0) in the assessment of
+PMC10680477 SMOK [1] The patient seldom consumes fruits and vegetables, drinks 2 liters of water per day, refrains from smoking and alcohol, and has routine menstrual cycles.
+PMC13111012 PNA [1] Initial differential diagnosis was pneumonia, pleural effusion, alveolar hemorrhage, haemothorax, but no history of trauma or anticoagulation therapy.
+PMC13111012 ANEM [1] Initial laboratory tests showed severe anemia (Hb 88 g/L; standard 133–177), thrombocytopenia (113 G/L; standard 150–350), leucocytosis (11.8 g/L; standard 4–10) ele
+PMC13111012 BLEED [1] cium gluconate 2 g), fibrinogen replacement (2 g for hypofibrinogenemia at 0.9 g/L; normal range 1.9–4.1) and transfusion of 4 units of red blood cells to raise the hemoglobin level above 100 g/L, in order to limit extramedullary haematopoiesis.
+PMC12202147 PNA [1] erruption in the treatment between August to September 2022 due to infections requiring admission (aspiration pneumonia and recurrent urinary tract infection).
+PMC8832855 CKD [1] ramipril), type 2 diabetes mellitus (treated with glargine, aspart, and voglibose), and a two-year history of chronic kidney disease (stage 4).
+PMC8832855 MI [1] During this period, he had been diagnosed with non-ST elevation myocardial infarction (NSTEMI).
+PMC8832855 BLEED [1] His hemoglobin dropped from 12.3 to 6.5 g/dL, which was most likely due to renal causes and blood loss during IVVHF, and he was given a three-unit red blood cell transfusion.
+PMC12967361 ASTH [1] ophrenia, primary hypertension, T2DM, myocardial injury, cerebral ischemic focus, constipation, cough variant asthma, and a left femoral neck fracture.
+PMC12967361 ANEM [1] bility, type A lactic acidosis, which is driven by clear tissue hypoxia or hypoperfusion (e.g., shock, severe anemia, heart failure, or carbon monoxide poisoning), was dismissed given the absence of such clinical conditions.
+PMC12967361 INSUL [1] ng from August 14, metformin tablets were discontinued, and the patient was treated once daily with a glucose-insulin-potassium (GIK) solution consisting of 500 mL of 5% glucose injection, 4 units of insulin injection, and 10 mL of potas
+PMC12967361 HF [1] type A lactic acidosis, which is driven by clear tissue hypoxia or hypoperfusion (e.g., shock, severe anemia, heart failure, or carbon monoxide poisoning), was dismissed given the absence of such clinical conditions.
+PMC13221205 RF [1] Vasopressor support with norepinephrine was initiated, and endotracheal intubation was performed for respiratory failure.
+PMC13221205 DNR [1] Despite prompt resuscitative measures, the patient’s condition deteriorated rapidly.
+PMC11325169 SMOK [1] emic attack (TIA), non-obstructing kidney stone, and bilateral knee osteoarthritis, with a 45-year history of smoking presented to the emergency department with a complaint of a one-week history of dysuria that was associated with sub
+PMC6659762 DVT [1] , recent travel, recent illness, fevers or feeling overheated, significant alcohol or drug use, or history of deep vein thrombosis.
+PMC10106009 DEP [1]  (ECG) revealed sinus tachycardia of 102, with nonspecific T-wave abnormalities, and no ST-segment elevations/depressions (Figure 1A).
+PMC10106009 ANX [1] She reported a profound increase in anxiety level due to a destructive family altercation.
+PMC10106009 MI [1] She was initially admitted for non-ST-elevation myocardial infarction in the setting of active coronavirus disease 2019 (COVID-19) infection.
+PMC13747622 HTN [1] Past medical history was unremarkable for diabetes mellitus, hypertension, or chronic illnesses.
+PMC13747622 DM [1] Past medical history was unremarkable for diabetes mellitus, hypertension, or chronic illnesses.
+PMC13747622 ANX [1] She reported significant relief from her initial anxiety and was satisfied with the care provided and the outcome of the treatment.
+PMC13401791 DM [1] The patient’s past medical history included pre-diabetes, hypertension, prostatitis, benign prostatic hyperplasia (BPH), and left renal calculi.
+PMC13674251 DEP [5] She reported a five-month history of progressively worsening depressive symptoms, including persistent low mood, anhedonia, reduced appetite, fatigue, insomnia, and impaired occupational fu
+PMC13674251 ANX [2] Her PHQ-9 score was 18, indicating moderately severe depression, while her GAD-7 score was 9, indicating mild anxiety symptoms.
+PMC13580653 PLT [2] The infant was hospitalized for 8 days and diagnosed with CMV-associated thrombocytopenia and acute CMV hepatitis.
+PMC13549894 AKI [2] Notably, the patient had no prior history of kidney disease, and this episode of AKI primarily involved tubular damage.
+PMC13549894 DNR [1] ccinate at a dose of 40 mg, supplemented with symptomatic treatments including urine alkalinization and fluid resuscitation.
+PMC11870751 PNA [1] Hence, based on the diagnosis of pneumonia, empirical antibiotic therapy was initiated, with ceftriaxone and azithromycin.
+PMC13673516 OBES [1] A 47-year-old man with morbid obesity (height, 167.1 cm; body weight, 164.7 kg; corresponding to a BMI of 59.1 kg/m2) was referred to our hospital for met
+PMC13530972 HTN [1] She had no history of hypertension, hyperlipidemia, or drug allergies.
+PMC13530972 LIPID [1] She had no history of hypertension, hyperlipidemia, or drug allergies.
+PMC13530972 CVA [3] In June 2022, she suffered an acute right temporal lobe ischemic stroke due to cerebral embolism.
+PMC10723805 GERD [1] h a chronic dry cough and was initially treated for an upper respiratory tract infection and gastroesophageal reflux disease.
+PMC6007533 DEP [4] In 2015, the patient was started on sertraline 25 mg daily for depressive symptoms triggered by loss of his mother.
+PMC6007533 ANX [3] On admission, the patient appeared to be very anxious and reported having an anxiety attack the day before his ED visit.
+PMC8343444 GERD [1] Again, it was found that the tricuspid closure improved and only with a small amount of reflux.
+PMC8343444 CAD [1] There was no past medical history of coronary artery disease, cardiomyopathy, heart failure, dysrhythmia, sudden death, or autoimmune disease.
+PMC8343444 HF [1] There was no past medical history of coronary artery disease, cardiomyopathy, heart failure, dysrhythmia, sudden death, or autoimmune disease.
+PMC12746936 DEP [1] Acute pericarditis was further excluded due to the absence of diffuse ST-segment depression in lead VR.
+PMC9097639 PLT [2] The patient had a history of diabetes mellitus type II, stroke, idiopathic thrombocytopenic purpura on steroid therapy, and previous percutaneous coronary intervention (PCI) for severe obstruction of the circum
+PMC9097639 DNR [2] our after intensive care unit (ICU) admission, the patient developed pulseless electrical activity, therefore resuscitation maneuvers were initiated.
+PMC11544423 STENT [5] tery (LCA) and 27.6 mm for the right coronary artery (RCA) as measured from the lowest point of the Evolut R™ stent frame.
+PMC11544423 CVA [1] tient was living independently with no signs of heart failure although she had suffered a non-disabling minor stroke not related to the valvular interventions.
+PMC11544423 HF [2] A 73-year-old female patient was admitted for signs of heart failure.
+PMC12318737 PNA [1] During the following months, the patient was hospitalized for influenza A viral pneumonia, which led to acute kidney injury with a peak serum creatinine of 2.0 mg/dL.
+PMC13526259 STENT [7] as predilated and sized with a 2.0 × 18 mm semi-compliant balloon (Figure 4E), and a 2.5 × 18 mm drug-eluting stent was implanted with full coverage (Figure 5A and B).
+PMC13526259 CVA [1] Summed scores involved myocardial percentage, transient ischaemic dilatation, and rest ejection fraction were unavailable.
+PMC13630756 SMOK [1] No history of smoking or alcohol consumption.
+PMC11312071 RF [1] Unfortunately, she was readmitted to the hospital on Day 20 due to hypoxic respiratory failure, along with septic shock, and died on Day 26 (Figure 3).
+PMC10583988 HTN [1] She had multiple comorbidities, including hypertension, dyslipidemia, diabetes mellitus, and hypothyroidism; she also had a history of transient ischemic attack, for which sh
+PMC10583988 OBES [2] A 56-year-old morbidly obese woman with a body mass index (BMI) of 33.2 kg/m2 presented with ESRD due to diabetic nephropathy.
+PMC10583988 GERD [1] The detrusor muscle was then closed using a continuous suture to form an anti-reflux mechanism.
+PMC10583988 STENT [1] us sutures were made with 4-0 Monocryl sutures (Ethicon Inc.) over the previously inserted 6F, 14-cm double-J stent (Fig.
+PMC7758532 DEP [2] Psychiatric examination showed a score of 9 on the Hamilton Anxiety Scale, 5 on the Hamilton Depression Scale, 13 on the Epworth sleepiness scale, and a Pittsburgh sleep quality index of 19.
+PMC7758532 ANX [2] Psychiatric examination showed a score of 9 on the Hamilton Anxiety Scale, 5 on the Hamilton Depression Scale, 13 on the Epworth sleepiness scale, and a Pittsburgh sleep quality index of 
+PMC7758532 SMOK [1] He denied smoking and did not present any relevant family history of seizures.
+PMC10666073 SMOK [1] She denied any recent travel, contact with sick patients, smoking, and the use of alcohol or drugs.
+PMC12328136 HTN [1] orenal syndrome secondary to non-ischemic cardiomyopathy, characterized by an ejection fraction of 40-45% and hypertension, presented to the hemodialysis unit for his scheduled dialysis session.
+PMC12328136 ANEM [2] eucovorin, which continued for over a year but was frequently interrupted due to episodes of acute blood loss anemia.
+PMC7454490 PNA [1]  and initiated on treatment with remdesivir per clinical trial and empiric antibiotics for community-acquired pneumonia.
+PMC7454490 CAD [1] instability and an acute kidney injury, cardiac catheterization or ECG-gated CT angiography for evaluation of coronary artery disease or pulmonary embolism was not feasible.
+PMC7454490 DNR [1] Norepinephrine, vasopressin, and hydrocortisone were used for distributive shock refractory to fluid resuscitation.
+PMC5124704 OBES [1] A 64-year-old morbidly obese woman with a history of diabetes, hypertension, and atrial fibrillation presented to an outside hospital (OSH) for PO 
+PMC5124704 RF [1] She was admitted to the medical intensive care unit for respiratory failure and metabolic acidosis in the setting of frequent bilious emesis.
+PMC9960027 COPD [1]  kidney disease (CKD), heart failure with preserved ejection fraction (HFpEF), obstructive sleep apnea (OSA), chronic obstructive pulmonary disease (COPD), pulmonary hypertension, hypertension (HTN), hyperlipidemia (HLD), bipolar disorder, and depre
+PMC9960027 CKD [1] ory of atrial fibrillation (A-fib) treated with apixaban, insulin-dependent diabetes mellitus (IDDM), stage 4 chronic kidney disease (CKD), heart failure with preserved ejection fraction (HFpEF), obstructive sleep apnea (OSA), chronic obstructive pulmo
+PMC9960027 PNA [1] further cemented the diagnosis of DILI with subsequent ALF in the setting of remdesivir exposure for COVID-19 pneumonia treatment.
+PMC9960027 DEP [1] onary disease (COPD), pulmonary hypertension, hypertension (HTN), hyperlipidemia (HLD), bipolar disorder, and depression was seen in the emergency department (ED) for upper respiratory symptoms, peripheral cyanosis, productive cough, head
+PMC9960027 DNR [2] ter unresponsive without a palpable pulse, requiring advanced cardiovascular life support and cardiopulmonary resuscitation with IV epinephrine.
+PMC11769581 DM [1] .2 cm, weight 61.6 kg, and body mass index (BMI) 23.4 kg/m2) with end-stage renal disease secondary to Type 1 diabetes mellitus (T1DM) diagnosed at the age of 20 underwent intraperitoneal enteric drained SPK transplantation with uretera
+PMC11769581 STENT [2] (T1DM) diagnosed at the age of 20 underwent intraperitoneal enteric drained SPK transplantation with ureteral stent placement on December 23, 2023.
+PMC9991066 CVA [1] ity of 4.22 m/s, mean gradient of 35 mmHg, aortic valve area of 0.68 cm2, Doppler velocity index of 0.18, and stroke volume index of 35 mL/m2.
+PMC9991066 HF [1] y of chronic kidney disease, coronary artery disease with three-vessel coronary artery bypass grafts, chronic heart failure with left ventricular ejection fraction (LVEF) of 35%, and low-flow, low-gradient (LFLG) severe aortic valve stenosis i
+PMC10024806 THY [2] The results of the investigations pointed to central hypothyroidism with lowered free T3 levels, free T4 levels, and TSH levels.
+PMC7049743 DEP [4] She was profoundly anxious and depressive, and attempted a few unsuccessful suicides.
+PMC7049743 ANX [3] Hospital anxiety and depression scale (HADS) was 12 for anxiety and 14 for depression.
+PMC7049743 CVA [3] The patient had a “hemorrhagic stroke” 10 years ago that resulted in hemiplegia on the right side.
+PMC9610455 DVT [1] He was prescribed rivaroxaban 15 mg twice daily for 1 month after being diagnosed with DVT.
+PMC11415152 ANEM [2] Pernicious anemia, iron deficiency anemia, and burning mouth syndrome were the differential diagnoses initially made based on the observa
+PMC11415152 ANX [1] The possible connection between persistent anxiety and burning mouth syndrome was also discussed.
+PMC10717298 HTN [1] ent had a medical history of type II diabetes mellitus on insulin therapy, dyslipidemia under medication, and hypertensive heart disease with an inferior myocardial infarction episode approximately 20 years ago.
+PMC10717298 CABG [1] nt was placed in lithotomy position and underwent median sternotomy, pericardial opening, and coronary artery bypass grafting (CABG) using the left internal mammary artery (LIMA) on the beating heart.
+PMC12224262 ANEM [1] Systemic (fever), immune (high anti-dsDNA antibodies), hematologic (leukopenia, thrombocytopenia, autoimmune anemia), and skin-mucosal (oral ulcers) domains were involved (Table 1).
+PMC13286311 HTN [1] He was previously healthy and denied a history of hypertension, hepatitis, tuberculosis, neuropsychiatric disorders, or drug allergies.
+PMC13286311 DEP [6] Combined with the results of admission examinations, suicidal tendency-related depressive manifestations caused by genetic, dietary, or environmental factors were excluded.
+PMC13286311 SMOK [1] The patient had no history of smoking, alcohol use, or notable family history.
+PMC12106781 LIPID [1] A 37-year-old Taiwanese man with well-managed hypertension, but no history of diabetes mellitus, dyslipidemia, obesity, smoking, alcohol use, or betel nut chewing, was diagnosed with stage III NPC, initially staged as T3N2cM0
+PMC12106781 DM [1] A 37-year-old Taiwanese man with well-managed hypertension, but no history of diabetes mellitus, dyslipidemia, obesity, smoking, alcohol use, or betel nut chewing, was diagnosed with stage III NPC, initia
+PMC12106781 OBES [1]  37-year-old Taiwanese man with well-managed hypertension, but no history of diabetes mellitus, dyslipidemia, obesity, smoking, alcohol use, or betel nut chewing, was diagnosed with stage III NPC, initially staged as T3N2cM0.
+PMC12106781 PNA [1] Despite rehabilitation for dysphagia, he developed aspiration pneumonia in July 2016, necessitating a percutaneous endoscopic gastrostomy in the same month.
+PMC12106781 ANEM [1] Blood tests showed no evidence of anemia or thyroid dysfunction.
+PMC12106781 SMOK [1] old Taiwanese man with well-managed hypertension, but no history of diabetes mellitus, dyslipidemia, obesity, smoking, alcohol use, or betel nut chewing, was diagnosed with stage III NPC, initially staged as T3N2cM0.
+PMC12106781 STENT [5] n the diagnosis of high-grade stenosis of the left ICA, he was admitted in May 2019 for evaluation of carotid stenting.
+PMC13471701 PNA [9] Chest and abdominal computed tomography findings were unremarkable, showing no signs of pneumonia or iliopsoas abscesses.
+PMC13633879 DM [1] Her medical history was significant for hypertension, hyperlipidemia, and type 2 diabetes mellitus complicated by peripheral neuropathy.
+PMC12537366 DM [1] There was no history of diabetes, cardiovascular disease, or chronic kidney disease.
+PMC12537366 CKD [1] There was no history of diabetes, cardiovascular disease, or chronic kidney disease.
+PMC12537366 SMOK [1] The patient denied a family history of tumors and reported no smoking or alcohol consumption.
+PMC13634494 ANEM [9] The clinical course was marked by five episodes of severe anemia, with hemoglobin (Hb) levels ranging from 3 g/dL to 5 g/dL, each requiring repeated blood transfusions.
+PMC13634494 BLEED [1] The clinical course was marked by five episodes of severe anemia, with hemoglobin (Hb) levels ranging from 3 g/dL to 5 g/dL, each requiring repeated blood transfusions.
+PMC10825077 SMOK [1] A 79-year-old Caucasian woman with a notable history of 45-pack-year smoking, chronic hypertension, and dyslipidemia, sought care at the clinic due to persistent right-sided chest pain for the 
+PMC4407619 SMOK [1] He denied using alcohol or tobacco.
+PMC4407619 STENT [1] Angiography revealed a 99% mid-LAD lesion and he received a stent (Figures 4(a) and 4(b)).
+PMC9936515 DEP [2] atient referred to Ibn-Sina outpatient psychiatry clinic in Mashhad, Iran, in June 2019, with a mixed anxiety depressive disorder during her breastfeeding period.
+PMC9936515 ANX [4] female patient referred to Ibn-Sina outpatient psychiatry clinic in Mashhad, Iran, in June 2019, with a mixed anxiety depressive disorder during her breastfeeding period.
+PMC9936515 INS [1] al adult psychiatry outpatient clinic with a 3-month history of mood symptoms; including low mood, anhedonia, insomnia, anxiety, loss of energy, and decreased appetite.
+PMC9936515 SMOK [1] She had never smoked, nor used alcohol, cannabis, or any illicit substances.
+PMC8358798 DVT [1] Thrombosis at other sites was excluded; no deep vein thrombosis of the abdomen and lower extremities was found by ultrasonography.
+PMC8276599 STENT [2] lated with a 2.5 mm × 20 mm semi-compliant balloon (Emerge, Boston Scientific, Marlborough, MA, USA) and then stented with a 2.5 mm × 20 mm PK Papyrus covered stent (Biotronik AG, Bülach, Switzerland).
+PMC8276599 MI [1] Subsequent to PCI, thrombolysis in myocardial infarction (TIMI) 3 flow was achieved.
+PMC8276599 DNR [1] Return of the spontaneous circulation was achieved with one cycle of cardiopulmonary resuscitation (CPR).
+PMC13676453 SMOK [1] A 71-year-old man with a history of hypertension and no history of smoking initially sought medical care for perineal induration accompanied by difficulty in defecation and intermittent episo
+PMC12488197 CKD [1] d of mitral regurgitation, atrial fibrillation (AF) managed with a permanent pacemaker, rheumatoid arthritis, chronic kidney disease (stage II), and osteoarthritis.
+PMC12488197 NA [1] The admission was complicated by persistent hyponatraemia (serum sodium 121 mmol/L), which endocrinology attributed to syndrome of inappropriate antidiuretic hormone secret
+PMC12488197 PNA [1] A culture of the aspirate demonstrated growth of Group B Streptococcus and Klebsiella pneumoniae.
+PMC12488197 UTI [1] The clinical picture was initially suggestive of an upper urinary tract infection (UTI), and the patient was discharged on oral cefalexin with no planned follow-up.
+PMC12488197 BLEED [1] Despite this, following three blood transfusions, the patient’s haemoglobin stabilised at 95 g/L, his inflammatory markers improved, and he was discharged after 18 days with outpatient follow-up 
+PMC12530166 DM [1] A 50-year-old woman with a history of hypertension, hypercholesterolemia, pre-diabetes, migraine, prior lacunar ischaemic stroke, small vessel disease, and functional neurological disorder (FND) with left
+PMC12530166 STENT [5] 3, 2025, the aneurysm underwent coil embolisation with deployment of a 4.25 mm × 14 mm Pipeline flow-diverter stent across the right paraclinoid ICA, achieving stasis within the aneurysm and preserving cerebral blood flow without compl
+PMC12864085 CKD [1] The patient had a 10-year history of type 2 diabetes and a 3-year history of stage 4 chronic kidney disease.
+PMC3414802 THY [1] The patient has a past history of hypothyroidism and enlargement 10 years earlier and takes 50 μg levothyroxinesodiumdaily.
+PMC12436138 HTN [1] old woman with a past medical history of type 1 diabetes, retinopathy of the right eye, ESKD on hemodialysis, hypertension, and previous gastric ulcers with gastrointestinal (GI) bleeding secondary to Helicobacter pylori who presented to the 
+PMC12436138 DM [2] We present the case of a 31-year-old woman with a past medical history of type 1 diabetes, retinopathy of the right eye, ESKD on hemodialysis, hypertension, and previous gastric ulcers with gastrointestinal 
+PMC12436138 DVT [2] DVT.
+PMC5019921 SMOK [1] Her past medical history was significant for anemia, hypothyroidism, and a 40-pack-year history of smoking.
+PMC12276047 SMOK [1] We report the case of a 63-year-old patient with a history of chronic smoking (80 pack-years), bacteriologically confirmed pulmonary tuberculosis (TB) in 1988, and hypothyroidism treated with le

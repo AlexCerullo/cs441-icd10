@@ -1,0 +1,151 @@
+#1 PMC7171735 D64.9 assigned by pass2 | evidence: progressive anemia and thrombocytopenia
+   p1 ['Z87.891', 'I10'] p2 ['Z87.891', 'I10', 'D64.9', 'D69.6'] | p1: Type 2 diabetes with poorly controlled blood sugar (hyperglycemia) so no E11.9; pneumonia fungal (organism-specific); anemia and thrombocytopenia attributed to amphotericin B.; p2: DM2 diagnosed with poorly controlled blood sugar, treated as hyperglycemia so E11.9 withheld; anemia/thrombocytopenia during amphotericin not stated as drug-induced
+   - Because of progressive anemia and thrombocytopenia, amphotericin B was discontinued on day 36.
+#2 PMC7171735 D69.6 assigned by pass2 | evidence: progressive anemia and thrombocytopenia
+   p1 ['Z87.891', 'I10'] p2 ['Z87.891', 'I10', 'D64.9', 'D69.6'] | p1: Type 2 diabetes with poorly controlled blood sugar (hyperglycemia) so no E11.9; pneumonia fungal (organism-specific); anemia and thrombocytopenia attributed to amphotericin B.; p2: DM2 diagnosed with poorly controlled blood sugar, treated as hyperglycemia so E11.9 withheld; anemia/thrombocytopenia during amphotericin not stated as drug-induced
+   - Because of progressive anemia and thrombocytopenia, amphotericin B was discontinued on day 36.
+#3 PMC8669552 Y92.239 assigned by pass1 | evidence: coronary artery perforation was detected by contrast injection; this was a complication
+   p1 ['Z95.1', 'Y92.239'] p2 ['Z95.1'] | p1: CAD not I25.10 because angina present; clopidogrel started this stay; Y92.239 for in-hospital PCI complication is borderline (procedure room not named).; p2: Clopidogrel only added for the PCI and patient died in stay, so no Z79.02; stents placed this stay not Z95.5
+   - A 52-year-old male who had undergone CABG due to effort angina pectoris (left internal-thoracic artery to S7, free right internal-thoracic artery to S12, and free right radial artery to S4PD) 2 years prior visited our hospital for a recurrence of effort angina pectoris.
+#4 PMC12711498 I25.10 assigned by pass2 | evidence: atherosclerotic changes in the aorta and coronary arteries
+   p1 ['I10', 'I48.0', 'D64.9', 'D62'] p2 ['I10', 'I48.0', 'D64.9', 'I25.10'] | p1: Diabetes with hyperglycemia so no E11.9; 'type I respiratory failure' not stated acute so no J96.01; prior stroke has residual hemiparesis; anemia on admission plus later bleeding drop both coded (borderline).; p2: E11.9 omitted because hyperglycemia stated; I25.10 borderline (imaging finding); respiratory failure not worded acute; stroke has residual hemiparesis so no Z86.73; aspirin alone
+   - Chest CT revealed left lower lobe consolidation, bilateral pleural effusions, and atherosclerotic changes in the aorta and coronary arteries.
+#5 PMC12711498 D62 assigned by pass1 | evidence: positive fecal occult blood testing, with hemoglobin declining
+   p1 ['I10', 'I48.0', 'D64.9', 'D62'] p2 ['I10', 'I48.0', 'D64.9', 'I25.10'] | p1: Diabetes with hyperglycemia so no E11.9; 'type I respiratory failure' not stated acute so no J96.01; prior stroke has residual hemiparesis; anemia on admission plus later bleeding drop both coded (borderline).; p2: E11.9 omitted because hyperglycemia stated; I25.10 borderline (imaging finding); respiratory failure not worded acute; stroke has residual hemiparesis so no Z86.73; aspirin alone
+   - Initial laboratory investigations demonstrated type I respiratory failure, moderate anemia, hyperglycemia, hypoalbuminemia, and hypocalcemia.
+   - The clinical course was complicated by gastrointestinal bleeding manifested as melena and positive fecal occult blood testing, with hemoglobin declining.
+   - This was managed with proton pump inhibitor therapy, somatostatin infusion, blood transfusion, and parenteral nutrition.
+#6 PMC8604455 Z79.02 assigned by pass1 | evidence: amlodipine, aspirin, cilostazol
+   p1 ['Z86.73', 'Z79.01', 'Z79.02', 'N18.9', 'Z87.891'] p2 ['Z79.01', 'Z87.891', 'N18.9', 'Z86.73'] | p1: Z79.02 borderline: cilostazol is an antiplatelet not named in the guideline list; anemia of chronic disease not D64.9; thrombocytopenia is part of pancytopenia (no D69.6); no hypertension stated.; p2: Anemia is of chronic disease (no D64.9); cilostazol not coded as Z79.02
+   - Her home medications included amlodipine, aspirin, cilostazol, cyanocobalamin, furosemide, metoprolol, pantoprazole, MVMs, potassium chloride tablets, and rosuvastatin.
+#7 PMC11170061 D69.6 assigned by pass2 | evidence: fever, thrombocytopenia, autoimmune hemolysis, and the presence of anti-ds-DNA
+   p1 [] p2 ['D69.6'] | p1: thrombocytopenia stated as an SLE feature (cause given); TTP only suspected; p2: TTP not confirmed (ADAMTS13 42%)
+   - She was started on dual antiplatelet therapy and other supportive management.
+   - SLE was confirmed according to the European League Against Rheumatism/American College of Rheumatology (EULAR/ACR) criteria with features such as fever, thrombocytopenia, autoimmune hemolysis, and the presence of anti-ds-DNA (score 16).
+#8 PMC10072179 N17.9 assigned by pass2 | evidence: She experienced renal failure and required hemodialysis
+   p1 ['D64.9', 'Z66'] p2 ['Z66', 'N17.9', 'D64.9'] | p1: Renal failure requiring hemodialysis not stated as acute, N17.9 not assigned; DVT occurred during the described course (not a past history), so no Z86.718.; p2: Renal failure not labelled acute but occurred in septic shock (borderline); DVT occurred during the course, not past
+   - She experienced renal failure and required hemodialysis.
+#9 PMC12755924 Z23 assigned by pass1 | evidence: the patient's vaccines were updated as per his age
+   p1 ['J45.909', 'F41.9', 'K21.9', 'I10', 'E78.5', 'Z23'] p2 ['J45.909', 'F41.9', 'K21.9', 'I10', 'E78.5'] | p1: Z23 from 'vaccines were updated' with no named vaccine
+   - A pre-immunosuppressive workup was performed with normal results, and the patient’s vaccines were updated as per his age.
+#10 PMC11533468 J18.9 assigned by pass1 | evidence: He was diagnosed with pneumonia
+   p1 ['J18.9'] p2 [] | p1: pneumonia diagnosed before transfer, no organism named; later course is endocarditis
+   - He was diagnosed with pneumonia and treated with erythromycin and ampicillin/sulbactam (ABPC/SBT) for 2 weeks.
+#11 PMC8019162 I10 assigned by pass2 | evidence: amlodipine 10 mg for hypertension
+   p1 [] p2 ['N17.9', 'I10'] | p1: AKI with acute tubular injury and glomerulonephritis on biopsy, later dialysis: N17.9 and I10 not assigned; p2: AKI with biopsy pathology (GN/interstitial nephritis) named; kept N17.9 since AKI stated
+   - He had no personal or family history of chronic kidney disease (CKD).
+   - He was only taking amlodipine 10 mg for hypertension and had been receiving immunotherapy with dabrafenib and trametinib since December 2015.
+#12 PMC8019162 N17.9 assigned by pass2 | evidence: presented with acute kidney injury (AKI) and proteinuria
+   p1 [] p2 ['N17.9', 'I10'] | p1: AKI with acute tubular injury and glomerulonephritis on biopsy, later dialysis: N17.9 and I10 not assigned; p2: AKI with biopsy pathology (GN/interstitial nephritis) named; kept N17.9 since AKI stated
+   - A 58-year-old Caucasian male presented with acute kidney injury (AKI) and proteinuria in June 2016.
+   - The remainder of his physical examination was normal, and laboratory results indicated a creatinine level of 2.4 mg/dL with a urinary protein-to-creatinine ratio of 2 g/g.
+   - Widespread acute tubular injury with luminal dilatation and flattened epithelium.
+   - Repeat anti-GBM testing remained negative, and the patient’s creatinine eventually rose to a peak of 3.8’mg/dL.
+   - Serum creatinine improved to 2.5 mg/dL, and the active urinary sediment resolved.
+   - Unfortunately, 4 weeks after reinitiating nivolumab, his creatinine jumped from 2.8 to 5.8 mg/dL and home hemodialysis was initiated.
+#13 PMC13612573 K59.00 assigned by pass2 | evidence: chronic constipation emerged
+   p1 ['G47.00'] p2 ['K59.00', 'G47.00'] | p1: 'Chronic constipation' indexes to K59.09, so K59.00 not assigned (borderline); anxiety mentioned only as a treatment target.
+   - Concurrently, recurrent orthostatic dizziness-confirmed by the attending physician as orthostatic hypotension-and chronic constipation emerged.
+#14 PMC10404111 D62 assigned by pass1 | evidence: The patient lost approximately 1300 mL of blood
+   p1 ['F17.210', 'D62'] p2 ['F17.210'] | p1: Hb drop from ruptured ectopic hemorrhage treated with transfusion; anemia word absent (borderline D62); elevated lactic acid not called acidosis.; p2: Hb 6.0 and lactic acid without words anemia/acidosis
+   - She stated that she “passed out” with severe abdominal pain and had a minor amount of vaginal bleeding.
+   - A mass was found on the left cornual/interstitial tube, which appeared to be ruptured and actively bleeding.
+   - Preoperative hemoglobin in the ED was 8.3, and intraoperative hemoglobin was 6.0.
+#15 PMC9036080 D62 assigned by pass1 | evidence: down-trending haemoglobin from 9.9 to 6.1 gm/dL
+   p1 ['I48.91', 'Z79.01', 'Z79.02', 'J44.9', 'N18.9', 'D62'] p2 ['I48.91', 'J44.9', 'N18.9', 'Z79.01', 'Z79.02'] | p1: No hypertension stated so no I13.0; HFrEF not I50.32; ischaemic cardiomyopathy not coded I25.10; D62 for Hb drop from PA injury bleeding (borderline); event in cath lab so no Y92.239.; p2: HFrEF outside list; Hb drop not called anemia
+   - Laboratory testing post-procedure showed down-trending haemoglobin from 9.9 to 6.1 gm/dL and international normalized ratio of 2.1 even after transfusion of 1 unit of packed red blood cell (pRBC) and two units of fresh frozen plasma (FFP).
+   - The patient developed intermittent episodes of small-volume haemoptysis with ongoing conservative management (intravenous fluids, supplemental oxygen therapy, pRBC, and FFP transfusion).
+   - Investigations the following day showed improvement in dyspnoea with stabilization of haemoglobin (7.9 mg/dL) and improvement of creatinine (1.44 mg/dL) and BUN (38 mg/dL), after which the patient was discharged home.
+#16 PMC13242271 E11.9 assigned by pass2 | evidence: 14-year history of uncontrolled type 2 diabetes
+   p1 ['I10', 'E78.5', 'J44.9'] p2 ['E11.9', 'I10', 'E78.5', 'J44.9'] | p1: uncontrolled type 2 diabetes with elevated glucose = hyperglycaemia complication, so no E11.9; p2: Borderline: 'uncontrolled' diabetes with glucose 183 never called hyperglycemia, so E11.9 kept; stents placed this stay so no Z95.5
+   - A 70-year-old woman with a 14-year history of uncontrolled type 2 diabetes, with longitudinal HbA1c levels ranging from 7.2%-9.6%, hypertension, hyperlipidemia, and chronic obstructive pulmonary disease, has been experiencing sharp, intermittent left-sided ear pain for approximately three days leading up to her admission.
+   - Her point-of-care glucose was elevated at 183, likely from her uncontrolled diabetes, with a hemoglobin A1c of 7.6 at this admission.
+#17 PMC8967077 K59.00 assigned by pass2 | evidence: developed chronic constipation
+   p1 ['G89.29', 'I25.10', 'I10', 'K21.9', 'Z87.891', 'Z79.4', 'Z79.02', 'G47.00'] p2 ['Z79.4', 'I25.10', 'I10', 'K21.9', 'G47.00', 'K59.00', 'G89.29', 'Z87.891', 'Z79.02'] | p1: Diabetes with neuropathy so no E11.9; MDD recurrent severe not F32.9; chronic constipation was opioid-induced, not coded.; p2: E11.9 withheld (diabetic neuropathy); MDD recurrent severe is not F32.9; anxiety only a presenting symptom; constipation was opioid-related (borderline)
+   - The patient was started on opioids shortly after the procedure and developed chronic constipation.
+#18 PMC5797606 N18.9 assigned by pass1 | evidence: chronic renal insufficiency
+   p1 ['I12.9', 'N18.9', 'E87.1', 'F32.9', 'F41.9', 'D64.9'] p2 ['I12.9', 'E87.1', 'F32.9', 'F41.9', 'D64.9'] | p1: Hypercholesterinemia is pure hypercholesterolemia (no E78.5); 'smoking (25 pack years)' status unclear, no smoking code; D64.9 borderline (anemia during chemotherapy, cause not stated).; p2: Chronic renal insufficiency read as unspecified CKD; hypercholesterinemia is not E78.5; 25 pack years smoking unclear
+   - The work-up including PET/CT and analysis of the specimen removed by partial resection of the lower lobe of the right lung, pleura, and specimens of the sixth rib staged the tumor as pT3; pN0 (0/14); L0, V0; G2-G3; R0.
+   - Her comorbidities included hypertension, chronic renal insufficiency, recurrent hyponatremia, hypercholesterinemia, peripheral arterial occlusive disease, depression/anxiety disorder, and smoking (25 pack years).
+#19 PMC8510668 Z86.718 assigned by pass1 | evidence: bilateral lower extremity deep vein thrombosis treated with rivaroxaban
+   p1 ['I10', 'E11.9', 'E78.5', 'Z86.718', 'Z79.01', 'I48.91', 'J96.01'] p2 ['E11.9', 'I10', 'E78.5', 'I48.91', 'J96.01', 'Z79.01'] | p1: recent DVT listed under history while still on rivaroxaban; coded as history; p2: Z79.01 borderline (rivaroxaban for recent PE/DVT); morbid obesity excludes E66.9
+   - Other history included recent right lower lobe segmental pulmonary embolism and bilateral lower extremity deep vein thrombosis treated with rivaroxaban, recent resolution of a large right-sided pneumothorax, morbid obesity for her entire recorded adult life with body mass index (BMI) of 41.6, hypertension, type 2 diabetes mellit...
+#20 PMC8832855 Z95.5 assigned by pass1 | evidence: two stents were placed in the left anterior descending artery
+   p1 ['I12.9', 'E11.22', 'Z79.4', 'Z79.02', 'Z95.5'] p2 ['I12.9', 'E11.22', 'Z79.4', 'Z79.02'] | p1: CKD stage 4 so no N18 code; Z95.5 for the later sepsis admission after the PCI; Hb drop attributed only 'most likely' to blood loss, no D62; p2: CKD stage 4 so no N18.x; AKI and anemia not named as diagnoses; stents placed this stay
+   - Before the scheduled PCI, a loading dose of 300 mg clopidogrel and 300 mg aspirin were administered.
+   - During the procedure, two stents were placed in the left anterior descending artery, and two stents were placed in the right coronary artery.
+   - Considering his low glomerular filtration rate (GFR), we administered intravenous isotonic normal saline 24 h pre-procedure and post-procedure, respectively, and the dose of contrast for PCI was 150 mL.
+   - On the 10th day after the PCI procedure, his urine output increased to 1590 mL and creatinine level decreased to 3.16 mg/dL (Fig.
+   - PCI percutaneous coronary intervention, IVVHF intermittent venovenous hemofiltration
+#21 PMC11325169 Y92.239 assigned by pass1 | evidence: Upon admission, the patient received IV ceftriaxone as an empiric therapy
+   p1 ['Z86.73', 'N39.0', 'Y92.239'] p2 ['Z86.73', 'N39.0'] | p1: Y92.239 borderline: in-hospital adverse drug reaction (Kounis) with no room stated; 45-year smoking history with no current/quit status, so no smoking code.; p2: 45-year smoking history with no stop/current statement: neither smoking code
+   - A further detailed history of allergies has revealed that she had a distant history of dyspnea, itchiness, and rash after taking ceftriaxone in another hospital.
+#22 PMC10106009 F17.210 assigned by pass2 | evidence: hypertension, tobacco dependence
+   p1 ['I25.10', 'I11.0', 'I50.32', 'J44.9', 'Z95.5', 'Z79.02'] p2 ['I25.10', 'I11.0', 'I50.32', 'J44.9', 'F17.210', 'Z79.02', 'Z95.5'] | p1: HFpEF read as chronic diastolic HF; 'tobacco dependence' with no current/stopped statement left uncoded; COVID without stated lower respiratory infection; p2: F17.210 borderline: tobacco dependence stated, current use not explicit
+   - A 65-year-old female with a history of coronary artery disease (CAD), heart failure with preserved ejection fraction, chronic obstructive pulmonary disease, hypertension, tobacco dependence, and prior polysubstance use disorder, presented for acute onset chest pain and shortness of breath.
+   - She had a 15 pack years history of smoking tobacco.
+#23 PMC13549894 N18.9 assigned by pass2 | evidence: the condition had progressed from AKI to CKD
+   p1 ['E87.2'] p2 ['E87.2', 'N18.9'] | p1: AKI with moderate acute tubular injury (oxalate nephropathy) treated as named pathology, so no N17.9 (borderline); CKD only established at follow-up a year later, not coded.; p2: AKI described as acute tubular injury (oxalate nephropathy) so N17.9 not assigned; CKD only stated at follow-up, borderline
+   - Notably, the patient had no prior history of kidney disease, and this episode of AKI primarily involved tubular damage.
+   - Based on the results of multiple post-discharge follow-up assessments, the patient’s renal function never returned to normal, indicating that the condition had progressed from AKI to CKD.
+#24 PMC13673516 G47.33 assigned by pass2 | evidence: sleep apnea syndrome requiring continuous positive airway pressure
+   p1 ['E11.9', 'E78.5', 'I10'] p2 ['E11.9', 'G47.33', 'E78.5', 'I10'] | p1: Morbid obesity -> no E66.9; 'sleep apnea syndrome requiring CPAP' not stated obstructive, G47.33 not assigned (borderline); p2: Morbid obesity so no E66.9; sleep apnea type not stated as obstructive (CPAP) so G47.33 borderline
+   - His medical history included type 2 diabetes mellitus treated with oral diabetes drugs, sleep apnea syndrome requiring continuous positive airway pressure, nonalcoholic fatty liver disease, dyslipidemia, hyperuricemia, and hypertension.
+#25 PMC9097639 I25.10 assigned by pass1 | evidence: previous percutaneous coronary intervention (PCI) for severe obstruction of the circumflex coronary artery
+   p1 ['E11.9', 'Z86.73', 'Z95.5', 'I25.10', 'I48.91'] p2 ['E11.9', 'Z86.73', 'I48.91', 'Z95.5'] | p1: Thrombocytopenia attributed to ITP, so no D69.6; postoperative low hemoglobin after hemorrhage not explicitly called anemia or attributed, D62 not assigned (borderline).; p2: ITP is a specific thrombocytopenia so no D69.6; low Hb 5.9 without word anemia; pulmonary hypertension is not I10
+   - The patient had a history of diabetes mellitus type II, stroke, idiopathic thrombocytopenic purpura on steroid therapy, and previous percutaneous coronary intervention (PCI) for severe obstruction of the circumflex coronary artery, 4 months prior to surgery.
+   - Preoperative coronary angiography revealed absence of residual stenosis with normal run-off of the circumflex coronary artery (Fig.
+   - The patient was emergently transferred to the catheterization lab and the angiography showed diffuse occlusive coronary artery vasospasm (Fig.
+   - 1 – B, D), ameliorated after intra-coronary administration of nitroglycerin (Fig 1 – E).
+   - Comparative view of the coronary arteries – preoperative and postoperative aspect (A: Preoperative coronary findings – right coronary artery.
+   - B: Postoperative coronary findings – right coronary artery with severe vasospasm.
+   - C: Preoperative coronary findings – left anterior descending artery and circumflex artery with permeable DES.
+#26 PMC11544423 I25.10 assigned by pass1 | evidence: borderline stenosis of the left main coronary artery
+   p1 ['Z95.1', 'I25.10'] p2 ['Z95.1'] | p1: Heart failure type not given (no I50.32); no hypertension diagnosis; prior PCI without stent stated, no Z95.5; I25.10 borderline; p2: Stents this stay; stroke occurred after; no explicit CAD or hypertension diagnosis
+   - The patient had previously undergone coronary artery bypass grafting, consecutive percutaneous coronary intervention (PCI) as well as a transfemoral TAVI with a 26 mm EVOLUT R™ THV due to aortic stenosis in 2019.
+   - Coronary angiography displayed a patent left internal mammary artery-LAD graft but a borderline stenosis of the left main coronary artery (minimum lumen area 5.5 mm2).
+   - Coronary height was 26.3 mm for the left coronary artery (LCA) and 27.6 mm for the right coronary artery (RCA) as measured from the lowest point of the Evolut R™ stent frame.
+   - Valve-to-coronary distance (VTC) was 7.9 mm for the LCA and 8.7 mm for the RCA, respectively.
+   - Pre-procedural CT scan with the index Evolut R 26 mm THV in relation to the aortic root and coronary ostia as well as access vessels.
+   - Upper right: cross-section at the level of the offspring of the coronary arteries.
+   - However, we decided on TAVI-in-TAVI with a Navitor™ 25 mm THV pursuing the following rationale: first, redo-Evolut™ was deemed unfavourable in terms of coronary access because of the valve’s small-cell stent frame, which was particularly relevant when considering the patient’s age and the newly implanted DES in the left main.
+#27 PMC5124704 Y92.239 assigned by pass1 | evidence: midline incision hematoma secondary to treatment with therapeutic Lovenox
+   p1 ['E11.9', 'I10', 'I48.91', 'E87.2', 'Z79.01', 'Y92.239'] p2 ['E11.9', 'I10', 'I48.91', 'E87.2', 'Z79.01'] | p1: Morbidly obese -> no E66.9; respiratory failure not stated acute hypoxic; Y92.239 for in-hospital adverse drug event (borderline); p2: Z79.01 borderline (therapeutic Lovenox for AF continued at discharge); morbid obesity excludes E66.9
+   - A 64-year-old morbidly obese woman with a history of diabetes, hypertension, and atrial fibrillation presented to an outside hospital (OSH) for PO intolerance with nausea, bilious emesis, and post-prandial abdominal pain.
+   - She was taken to the operating room for laparoscopic small bowel resection.
+#28 PMC10717298 D64.9 assigned by pass2 | evidence: We report only a slight anemia with hemoglobin equal to 9.9
+   p1 ['E11.9', 'Z79.4', 'E78.5', 'I25.2', 'I25.10'] p2 ['E11.9', 'Z79.4', 'E78.5', 'I25.2', 'I25.10', 'D64.9'] | p1: Hypertensive heart disease without stated heart failure is I11.9 (not listed), so no I10; slight anemia only at 9-month follow-up not coded.; p2: I25.10 inferred from LAD stenosis (borderline); hypertensive heart disease without HF is I11.9 so no I10
+   - We report only a slight anemia with hemoglobin equal to 9.9 mg/dL.
+#29 PMC12224262 D69.6 assigned by pass2 | evidence: hematologic (leukopenia, thrombocytopenia, autoimmune anemia)
+   p1 [] p2 ['D69.6'] | p1: Thrombocytopenia and autoimmune anemia are SLE manifestations (cause given), so D69.6 and D64.9 not assigned (borderline for D69.6).; p2: Autoimmune anemia is hemolytic type so no D64.9
+   - Systemic (fever), immune (high anti-dsDNA antibodies), hematologic (leukopenia, thrombocytopenia, autoimmune anemia), and skin-mucosal (oral ulcers) domains were involved (Table 1).
+#30 PMC7830075 D62 assigned by pass1 | evidence: his red blood cell count decreased and hemoglobin decreased to 51 g/L
+   p1 ['E11.9', 'I10', 'N40.0', 'D62'] p2 ['E11.9', 'I10', 'N40.0'] | p1: D62 from haemoglobin drop during GI bleeding without the word anemia; E11.9 from adult diabetes with no type; p2: Hemoglobin fall from GI bleeding but anemia not worded, so no D62/D64.9
+   - Our clinical consideration was gastrointestinal bleeding.
+   - His hemoglobin level was 56 g/L (normal range 120-160 g/L).
+   - He underwent multiple esophagogastroduodenoscopy (EGD) procedures that failed to identify the source of bleeding.
+   - For the initial diagnosis, we believed that decompensated cirrhosis led to gastrointestinal bleeding caused by esophageal and gastric varices.
+   - However, EGD revealed no bleeding from the esophagus fundus ventricularis varication or duodenal ulcer (Figure 1).
+   - To determine the location of bleeding, an abdominal CT examination was conducted using a multidetector row CT.
+   - Imaging of the stomach and the bottom of the pelvis showed varices but no bleeding.
+   - Follow-up CT and routine blood reexamination and routine stool examination showed no complications, such as bleeding, between May 2019 and March 2020.
+   - It also showed local bleeding.
+   - On CT, it presented as a high-density hemorrhage and a hematoma (orange arrows in Figure 3).
+#31 PMC8276599 I25.10 assigned by pass1 | evidence: showed severe proximal stenosis in the LAD artery
+   p1 ['Z95.1', 'Z87.891', 'I10', 'E78.5', 'I25.10', 'D62'] p2 ['Z87.891', 'I10', 'E78.5', 'Z95.1'] | p1: D62 borderline: haemoglobin drop attributed to bleeding but word anemia absent; prior PCI without stated stent so no Z95.5.; p2: Z95.5 not assigned: old PCI stent not stated; haemoglobin drop without word anemia not coded
+   - He had undergone off-pump CABG surgery 4 weeks earlier with LIMA graft to the left anterior descending (LAD) artery and saphaneous vein grafts (SVGs) to the right coronary artery (RCA) and to the circumflex (LCx) artery.
+   - His other cardiac history included previous percutaneous coronary intervention (PCI) to the LAD and LCx arteries 10 years before.
+   - Emergency diagnostic coronary angiography was performed via the right radial access route and showed severe proximal stenosis in the LAD artery.
+   - Following diagnostic coronary angiography, patient developed pulseless electrical activity cardiac arrest.
+   - Control coronary angiography was performed at 5 months and the patient underwent successful PCI to mid and proximal LAD into the left main (LM) artery with LCx ostium optimization (Figure 5).
+#32 PMC8276599 D62 assigned by pass1 | evidence: dropped to 79 g/L following LIMA avulsion. He received 2 units of blood transfusion
+   p1 ['Z95.1', 'Z87.891', 'I10', 'E78.5', 'I25.10', 'D62'] p2 ['Z87.891', 'I10', 'E78.5', 'Z95.1'] | p1: D62 borderline: haemoglobin drop attributed to bleeding but word anemia absent; prior PCI without stated stent so no Z95.5.; p2: Z95.5 not assigned: old PCI stent not stated; haemoglobin drop without word anemia not coded
+   - Seven hundred millilitres of haemorrhagic fluid was aspirated with slow drainage.
+   - His haemoglobin level post CABG (4 weeks prior to this admission) was measured at 100 g/L and dropped to 79 g/L following LIMA avulsion.
+   - He received 2 units of blood transfusion.
+#33 PMC12530166 Z87.891 assigned by pass2 | evidence: 35-year smoking history (15 cigarettes daily, transitioned to vaping)
+   p1 ['I10', 'Z86.73', 'Z79.02'] p2 ['I10', 'Z86.73', 'Z87.891', 'Z79.02'] | p1: Hypercholesterolemia -> no E78.5; cigarettes 'transitioned to vaping' so no F17.210 or Z87.891 (borderline); p2: Z87.891 borderline (switched to vaping); Z79.02 borderline (DAPT drugs not named, post flow-diverter stent)
+   - She had a 35-year smoking history (15 cigarettes daily, transitioned to vaping) and an unconfirmed nickel allergy.
+#34 PMC12276047 D64.9 assigned by pass2 | evidence: regenerative microcytic hypochromic anemia, with a hemoglobin level of 6.6 g/dL
+   p1 ['E03.9', 'K59.00', 'N17.9'] p2 ['E03.9', 'D64.9', 'N17.9', 'K59.00'] | p1: N17.9 borderline (renal failure due to MPA vasculitis); microcytic hypochromic anemia is a specified type, no D64.9; 'chronic smoking (80 pack-years)' status unclear, no smoking code.; p2: 80 pack-year smoking with no status stated: neither; D64.9 borderline (microcytic hypochromic but no cause named)
+   - The blood count showed a regenerative microcytic hypochromic anemia, with a hemoglobin level of 6.6 g/dL (reference: 13-16 g/dL), while the hemolysis panel was negative.

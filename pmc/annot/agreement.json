@@ -1,0 +1,316 @@
+{
+ "n_reports": 200,
+ "n_cells": 10000,
+ "codes_pass1": 493,
+ "codes_pass2": 493,
+ "both": 476,
+ "only_pass1": 17,
+ "only_pass2": 17,
+ "cohen_kappa": 0.9637290852838023,
+ "positive_agreement": 0.9655172413793104,
+ "cell_agreement": 0.9966,
+ "reports_identical": 0.85,
+ "mean_jaccard": 0.9425992063492064,
+ "per_code": [
+  {
+   "code": "E78.5",
+   "pass1": 35,
+   "pass2": 35,
+   "both": 35
+  },
+  {
+   "code": "I10",
+   "pass1": 65,
+   "pass2": 66,
+   "both": 65
+  },
+  {
+   "code": "Z87.891",
+   "pass1": 10,
+   "pass2": 11,
+   "both": 10
+  },
+  {
+   "code": "K21.9",
+   "pass1": 13,
+   "pass2": 13,
+   "both": 13
+  },
+  {
+   "code": "F32.9",
+   "pass1": 11,
+   "pass2": 11,
+   "both": 11
+  },
+  {
+   "code": "I25.10",
+   "pass1": 20,
+   "pass2": 18,
+   "both": 17
+  },
+  {
+   "code": "N17.9",
+   "pass1": 17,
+   "pass2": 19,
+   "both": 17
+  },
+  {
+   "code": "F41.9",
+   "pass1": 5,
+   "pass2": 5,
+   "both": 5
+  },
+  {
+   "code": "Z79.01",
+   "pass1": 22,
+   "pass2": 22,
+   "both": 22
+  },
+  {
+   "code": "Z79.4",
+   "pass1": 14,
+   "pass2": 14,
+   "both": 14
+  },
+  {
+   "code": "E03.9",
+   "pass1": 12,
+   "pass2": 12,
+   "both": 12
+  },
+  {
+   "code": "E11.9",
+   "pass1": 24,
+   "pass2": 25,
+   "both": 24
+  },
+  {
+   "code": "G47.33",
+   "pass1": 8,
+   "pass2": 9,
+   "both": 8
+  },
+  {
+   "code": "D64.9",
+   "pass1": 16,
+   "pass2": 19,
+   "both": 16
+  },
+  {
+   "code": "E66.9",
+   "pass1": 9,
+   "pass2": 9,
+   "both": 9
+  },
+  {
+   "code": "I48.91",
+   "pass1": 16,
+   "pass2": 16,
+   "both": 16
+  },
+  {
+   "code": "F17.210",
+   "pass1": 6,
+   "pass2": 7,
+   "both": 6
+  },
+  {
+   "code": "Y92.9",
+   "pass1": 0,
+   "pass2": 0,
+   "both": 0
+  },
+  {
+   "code": "Z66",
+   "pass1": 3,
+   "pass2": 3,
+   "both": 3
+  },
+  {
+   "code": "J45.909",
+   "pass1": 9,
+   "pass2": 9,
+   "both": 9
+  },
+  {
+   "code": "Z79.02",
+   "pass1": 16,
+   "pass2": 15,
+   "both": 15
+  },
+  {
+   "code": "J44.9",
+   "pass1": 7,
+   "pass2": 7,
+   "both": 7
+  },
+  {
+   "code": "D62",
+   "pass1": 5,
+   "pass2": 0,
+   "both": 0
+  },
+  {
+   "code": "N39.0",
+   "pass1": 5,
+   "pass2": 5,
+   "both": 5
+  },
+  {
+   "code": "I12.9",
+   "pass1": 7,
+   "pass2": 7,
+   "both": 7
+  },
+  {
+   "code": "E11.22",
+   "pass1": 11,
+   "pass2": 11,
+   "both": 11
+  },
+  {
+   "code": "E87.1",
+   "pass1": 4,
+   "pass2": 4,
+   "both": 4
+  },
+  {
+   "code": "I25.2",
+   "pass1": 6,
+   "pass2": 6,
+   "both": 6
+  },
+  {
+   "code": "N18.9",
+   "pass1": 8,
+   "pass2": 8,
+   "both": 7
+  },
+  {
+   "code": "E87.2",
+   "pass1": 14,
+   "pass2": 14,
+   "both": 14
+  },
+  {
+   "code": "Z86.73",
+   "pass1": 10,
+   "pass2": 10,
+   "both": 10
+  },
+  {
+   "code": "Z95.5",
+   "pass1": 10,
+   "pass2": 9,
+   "both": 9
+  },
+  {
+   "code": "Z86.718",
+   "pass1": 2,
+   "pass2": 1,
+   "both": 1
+  },
+  {
+   "code": "G89.29",
+   "pass1": 2,
+   "pass2": 2,
+   "both": 2
+  },
+  {
+   "code": "I11.0",
+   "pass1": 4,
+   "pass2": 4,
+   "both": 4
+  },
+  {
+   "code": "K59.00",
+   "pass1": 5,
+   "pass2": 7,
+   "both": 5
+  },
+  {
+   "code": "N40.0",
+   "pass1": 4,
+   "pass2": 4,
+   "both": 4
+  },
+  {
+   "code": "N18.3",
+   "pass1": 6,
+   "pass2": 6,
+   "both": 6
+  },
+  {
+   "code": "I48.0",
+   "pass1": 7,
+   "pass2": 7,
+   "both": 7
+  },
+  {
+   "code": "I13.0",
+   "pass1": 2,
+   "pass2": 2,
+   "both": 2
+  },
+  {
+   "code": "G47.00",
+   "pass1": 4,
+   "pass2": 4,
+   "both": 4
+  },
+  {
+   "code": "D69.6",
+   "pass1": 7,
+   "pass2": 10,
+   "both": 7
+  },
+  {
+   "code": "Z95.1",
+   "pass1": 13,
+   "pass2": 13,
+   "both": 13
+  },
+  {
+   "code": "M10.9",
+   "pass1": 5,
+   "pass2": 5,
+   "both": 5
+  },
+  {
+   "code": "Y92.239",
+   "pass1": 3,
+   "pass2": 0,
+   "both": 0
+  },
+  {
+   "code": "J96.01",
+   "pass1": 4,
+   "pass2": 4,
+   "both": 4
+  },
+  {
+   "code": "J18.9",
+   "pass1": 3,
+   "pass2": 2,
+   "both": 2
+  },
+  {
+   "code": "Z23",
+   "pass1": 1,
+   "pass2": 0,
+   "both": 0
+  },
+  {
+   "code": "Y92.230",
+   "pass1": 0,
+   "pass2": 0,
+   "both": 0
+  },
+  {
+   "code": "I50.32",
+   "pass1": 3,
+   "pass2": 3,
+   "both": 3
+  }
+ ]
+}
